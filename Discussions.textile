@@ -1,1 +1,14 @@
-Room for discussions
+h2. Why Tcl?
+
+- crossplatform
+xmingwin
+
+- Inline C with critcl
+
+- Tk
+
+- interactive
+
+- stable, quick
+
+- flexibility: everything is a command
