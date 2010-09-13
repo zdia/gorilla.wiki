@@ -18,3 +18,11 @@ usage: /home/dia/Projekte/git/gorilla/sources/gorilla.tcl [Options] [<database>]
 If there is need for a command line version the wish could be listed on the *wishlist* wiki page. Perhaps something like
 
 bc. gorilla --get <database> --find <entry> --output <password> --clipboard 
+
+<hr>
+
+h3. I liked the gorilla icon in the Login Dialog. Can I get it back?
+
+Yes, since version 1.5.3.2. Try the checkbutton "Show gorilla icon" in the Preferences:Display tab. The next time you start you will see it.
+
+<hr>
