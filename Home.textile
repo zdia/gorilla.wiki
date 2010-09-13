@@ -33,6 +33,15 @@ The standalone versions in the Download directory don't need any installation. T
 
 h2. Versions:
 
+-  1.5.3.2 := * added ViewLogin menuitem to enable easy synchronization when merging two databases
+* workaround for mac command shortcut crash
+* added checkbutton in Preferences:Display:Show Gorilla icon
+* added menuitem Security:LockNow
+* focus for password login
+* find continues searches per default
+* testing existence of  files in OpenDialog combobox
+* fixing treeview font resizing issue
+
 -  1.5.3 := * MacOSX version uses Tk Cocoa styled application menu
 * the encryption algorithms are 64bit proof
 * variable font sizes and
