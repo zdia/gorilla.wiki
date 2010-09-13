@@ -1,0 +1,13 @@
+* win registry
+* Im Programm Sprache wählen...
+* Beim Eintippen Fokus unbedingt auf Eingabefeld lassen, sonst tippt man das Passwort sonstwohin!
+* Startroutinen: Falscher Aufruf: usage ..., Gibt es wish? Starkit...
+* Plattformabhängigkeiten Windows
+* In Applet verwandeln  - aber Sicherheitsaspekte!!!
+* help.txt ins Deutsche übersetzen und mit Hypertext Funktionalität
+* Drag and Drop Funktionalität noch nicht machbar...
+* setmenustate all disabled -> überprüfen auskommentieren
+* Login-Screen zentrieren
+* OpenDatabase beim ersten Mal: Beenden, sonst: etwa in New: Abbrechen
+* Farbigkeit
+* Tk und Ttk konsequent trennen
