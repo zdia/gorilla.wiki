@@ -49,6 +49,8 @@ But, as the merge report window, and the two separate pw db entries (one with a 
 
 Now that you mention it, I suppose I could open a second gorilla instance, open the pwdb a second time (after having saved it after the merge), and view both in parallel that way.  A "workaround" yes, an elegant solution, no.
 
+p((. _Added menuitem "View Login" which allows non-modal view windows. See 1.5.3.2_ (zdia 20.08.2010)
+
 <hr>
 
 p. 4) There have been instances where I would have liked to have had a "lock now" button on the main pw-gorilla window (the one with the tree of login id's that is the main GUI to the program).  Yes, I can wait for the auto-lock timer to expire and the window will lock.  But there have been instances where I would have liked to have "locked" it immediately by hitting a button.
