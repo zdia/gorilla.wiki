@@ -1,3 +1,20 @@
 h3. How to clear the database history?
 
 Just push the _Clear_ button in the Preferences:General notebook tab or delete the lines beginning with _lru=_ in the gorillarc. The next time you start _Password Gorilla_ the history is clear.
+
+hr. 
+
+h3. Are there any command line options for Password Gorilla?
+
+Yes, but they are rather rudimentary
+
+bc. gorilla --help
+usage: /home/dia/Projekte/git/gorilla/sources/gorilla.tcl [Options] [<database>]
+	Options:
+		--rc <name>	 Use <name> as configuration file (not the Registry).
+		--norc				Do not use a configuration file (or the Registry).
+		<database>		Open <database> on startup
+
+If there is need for a command line version the wish could be listed on the *wishlist* wiki page. Perhaps something like
+
+bc. gorilla --get <database> --find <entry> --output <password> --clipboard 
