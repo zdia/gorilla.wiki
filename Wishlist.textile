@@ -27,3 +27,7 @@ p((. However, where I'd like to be able to "compare" is in the situation where o
 p((. As things are at present, this compare could be handled quite easily if the edit password entry dialog box were not modal. (with the 1.42 starkit)  But it is modal, and so I have to open it, remember what I saw, close it, open the second inserted merged entry, remember what was present in the first, etc.  Being able to edit two separate entries simultaneously would provide just about 99.995% of my request.  Because then I'd edit the old entry from L, and the newly inserted entry (for the same login) from D's merged file at the same time, and mix/match the data around to create one final accurate entry, and delete the other entry.
 
 <hr>
+
+4) There have been instances where I would have liked to have had a "lock now" button on the main pw-gorilla window (the one with the tree of login id's that is the main GUI to the program).  Yes, I can wait for the auto-lock timer to expire and the window will lock.  But there have been instances where I would have liked to have "locked" it immediately by hitting a button.
+
+<hr>
