@@ -22,4 +22,4 @@ You can find a tarball, alternatively a zipball, of the source code with the act
 
 For bugs and issues, please login to "github":http://github.com/zdia/gorilla/issues. Macintosh users can also leave a message "here":http://www.scherello.de/gorilla/
 
-For Gorilla Password version 1.48 look at "http://www.fpx.de":http://www.fpx.de
+For Password Gorilla version 1.48 look at "http://www.fpx.de":http://www.fpx.de
