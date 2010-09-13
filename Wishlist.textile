@@ -15,6 +15,14 @@ p((.. _I'm sorry. Apple is rigid in this point:_ (zdia)
 
 bq. “No interpreted code may be downloaded and used in an Application except for code that is interpreted and run by Apple’s Published APIs and builtin interpreter(s)… An Application may not itself install or launch other executable code by any means, including without limitation through the use of a plug-in architecture, calling other frameworks, other APIs or otherwise.”
 
+p((.. Update Sept 9, 2010: http://www.geek.com/articles/mobile/apple-relaxes-ios-development-tool-restrictions-app-review-guidelines-released-2010099/ 
+
+bq. "    We are continually trying to make the App Store even better. We have listened to our developers and taken much of their feedback to heart. Based on their input, today we are making some important changes to our iOS Developer Program license in sections 3.3.1, 3.3.2 and 3.3.9 to relax some restrictions we put in place earlier this year.
+
+bq. In particular, we are relaxing all restrictions on the development tools used to create iOS apps, as long as the resulting apps do not download any code. This should give developers the flexibility they want, while preserving the security we need."
+
+p((.. Now there just needs to be a Tcl/Tk + Itcl system running on the iPhone.....
+
 <hr>
 
 3) One feature I would like to request is a way to compare two "login entries".  I wish for this the most after a merge and I have a listed conflict.  I'd like to be able to see side by side all the data in the two conflicting entries so that I can decide what to do, delete one, merge some data manually between them, etc.  This could be part of the "details" window after a merge and it would probably work out ok.
