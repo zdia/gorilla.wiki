@@ -20,6 +20,6 @@ Source Code: "Password Gorilla":http://github.com/zdia/gorilla/tree/master
 
 You can find a tarball, alternatively a zipball, of the source code with the actual release at "http://github.com/zdia/gorilla/downloads":http://github.com/zdia/gorilla/downloads
 
-You can send bugs and issues to "http://github.com/zdia/gorilla/issues":http://github.com/zdia/gorilla/issues
+For bugs and issues, please login to "github":http://github.com/zdia/gorilla/issues. Macintosh users can also leave a message "here":http://www.scherello.de/gorilla/
 
-Look "here":http://www.fpx.de for Gorilla Password version 1.48
+For Gorilla Password version 1.48 look at "http://www.fpx.de":http://www.fpx.de
