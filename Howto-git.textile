@@ -1,1 +1,21 @@
 Eine Kurzanleitung nach dem Buch "Pro Git" von Scott Chacon
+
+h2. Zu einem Projekt beitragen
+
+John und Jessica sind ein kleines privates Team, die Schreibzugang zu einem Server-Repository haben.
+
+John und Jessica holen sich das Server-Repository auf ihren Rechner, etwa:
+
+$ git clone john@githost:simplegit.git
+
+Dann wird lokal am Code gearbeitet:
+
+git commit -am "Code Example"
+
+git checkout -b testing
+git checkout master
+git merge testing
+git branch -d testing
+
+
+h2. Ein Projekt verwalten
