@@ -49,7 +49,7 @@ einen *remote branch* löschen:
 git push origin :branch
 
 einen *remote tag* löschen:
-
+git push origin :tag
 
 Uploading your own package can currently only be done via the flash on the site. We are looking for a way to offer command-line uploading. If you're just using git-archive, you could just push up a tag and the site will generate zip/tapball files for the tag automatically.
 
