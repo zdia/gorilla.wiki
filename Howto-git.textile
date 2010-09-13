@@ -42,8 +42,11 @@ Lokales Tagging
 git tag -a version -m "Text zur Version"
 git log --pretty=oneline bequemes Listing der commit history
 
-für den Server:
-git push origin __tag__
+h3. Upload
+
+Alle lokalen tags auf den Server laden: 
+
+pre. git push origin --tags
 
 h3. Löschen
 
