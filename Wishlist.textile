@@ -1,2 +1,11 @@
 1) I preferred the previous icon with the cute gorilla, was so unique.
+
+p((. _You mean starting the windows gorilla? V. 1.5.3.1 will have the gorilla ..._ (zdia)
+
 2) It would be great to have an application for iPhone. I personally use password gorilla on several machine, running both win and linux and the database is kept synchronized through DropBox, but I really miss it when I use my iPhone. 
+
+p((.. _I'm sorry. Apple is rigid in this point:_ (zdia)
+
+bq. “No interpreted code may be downloaded and used in an Application except for code that is interpreted and run by Apple’s Published APIs and builtin interpreter(s)… An Application may not itself install or launch other executable code by any means, including without limitation through the use of a plug-in architecture, calling other frameworks, other APIs or otherwise.”
+
+<hr>
