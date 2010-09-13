@@ -4,6 +4,8 @@ p((. _You mean starting the windows gorilla? V. 1.5.3.1 will have the gorilla ..
 
 p((. I did not add the above comment, but I second the gorilla's return.  The opening window with the gorilla image was better.
 
+p((. _Ok, I will add a checkbutton in the Preferences:Display tab. So everybody can decide for himself if wants a gorilla in the login dialog_ (zdia 27.7.10)
+
 2) It would be great to have an application for iPhone. I personally use password gorilla on several machine, running both win and linux and the database is kept synchronized through DropBox, but I really miss it when I use my iPhone. 
 
 p((.. _I'm sorry. Apple is rigid in this point:_ (zdia)
@@ -31,5 +33,7 @@ p((. As things are at present, this compare could be handled quite easily if the
 <hr>
 
 4) There have been instances where I would have liked to have had a "lock now" button on the main pw-gorilla window (the one with the tree of login id's that is the main GUI to the program).  Yes, I can wait for the auto-lock timer to expire and the window will lock.  But there have been instances where I would have liked to have "locked" it immediately by hitting a button.
+
+p((. _Yes, I agree, this button would be helpful. I will work on it_ (zdia 26.7.10)
 
 <hr>
