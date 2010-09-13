@@ -69,21 +69,21 @@ Downloading, on the other hand, should be possible via the command line. Automat
 
 h2. Ein Projekt verwalten
 
-h3. Commit-Nachricht nachträglich ändern
+h3. Die Commit-Nachricht nachträglich ändern
 
-git format-patch HEAD^^^
+bc. git format-patch HEAD^^^
 
-Es werden Dateien in der Form 0001-commit-message erzeugt, die die Commit-Diffs und Metadaten enthalten. Ein Hinweis zu den drei Caret Symbolen: Füge einfach eins pro Commit hinzu, die du zurück gehen möchtest, und sei konsistent! Update: Auf die letzten Commits kannst du auch mit der Syntax HEAD~n verweisen, in diesem Beispiel würden wir HEAD~3 verwenden. Fahre fort und bearbeite diese Dateien, so dass sie die passenden Informationen erhalten. Sobald du fertig bist, setzt du dein Repository um ein paar Commits zurück:
+Es werden Dateien in der Form 0001-commit-message erzeugt, die die Commit-Diffs und Metadaten enthalten. Ein Hinweis zu den drei Caret Symbolen: Füge einfach eins pro Commit hinzu, die du zurück gehen möchtest, und sei konsistent! Update: Auf die letzten Commits kannst du auch mit der Syntax HEAD~n verweisen, in diesem Beispiel würden wir HEAD~3 verwenden. Fahre fort und bearbeite diese Dateien mit deinem Lieblingseditor, so dass sie die passenden Informationen erhalten. Sobald du fertig bist, setzt du dein Repository um ein paar Commits zurück:
 
-git reset --hard HEAD^^^
+bc. git reset --hard HEAD^^^
 
-Jetzt kann jeder Commit angewendet werden und die Informationen werden behoben. Stelle die richtige Reihenfolge sicher! (gewöhnlich in aufsteigender Reihenfolge)
+Jetzt kann jeder Commit angewendet werden und die Informationen werden behoben. Stelle die richtige Reihenfolge sicher! (gewöhnlich in aufsteigender Reihenfolge). Erstelle nun die Commits:
 
-git am < 0001...
+bc. git am < 0001...
 git am < 0002...
 git am < 0003...
 
-Wenn du jetzt git log überprüfst, solltest du die richtigen Informationen sehen. Ist etwas schief gegangen, holt dich ein
+Wenn du jetzt git log überprüfst, solltest du die richtigen Informationen sehen. Ist etwas schief gegangen, bist du mit folgendem Kommando wieder am Ausgangspunkt:
 
-git reset --hard origin/master
+bc. git reset --hard master
 
