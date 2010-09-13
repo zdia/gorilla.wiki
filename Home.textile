@@ -12,15 +12,24 @@ Password Gorilla is a Tcl/Tk application which can run on Linux, Windows and Mac
 
 Executable Starkits for Linux, Mac OS X and Windows are "available":http://github.com/zdia/gorilla/downloads for those who do not want to install a full Tcl/Tk environment on their computer.
 
-*If you use the Tcl/Tk environment:* Password Gorilla depends on __Tcl/Tk version 8.5__ and the _Itcl_ package.
+* gorilla[_{version}_].bin (Unix)
+* gorilla[_{version}_].exe (Windows)
+* gorilla[_{version}_].zip (MacOSX)
 
-Source Code: "Password Gorilla":http://github.com/zdia/gorilla/tree/master
+*Source Code*: "Here":http://github.com/zdia/gorilla/tree/master you can check if the sources of the program are clean. Don't worry, there is no 10 Mb of C source code but about 300 KB of Tcl/Tk Script Code.
+
+Interested in Tcl/Tk? Look at this "site":http://www.tcl.tk/software/tcltk/
 
 You can find a tarball, alternatively a zipball, of the source code with the actual release at "http://github.com/zdia/gorilla/downloads":http://github.com/zdia/gorilla/downloads
 
 For bugs and issues, please login to "github":http://github.com/zdia/gorilla/issues. Macintosh users can also leave a message "here":http://www.scherello.de/gorilla/
 
 For Password Gorilla version 1.48 look at "http://www.fpx.de":http://www.fpx.de
+
+h2. Dependencies
+
+For the moment your Tcl/Tk environment should have installed *Itcl* and *Tk 8.5*.
+The standalone versions in the Download directory don't need any installation. They can be run out of the box.
 
 h2. Versions:
 
