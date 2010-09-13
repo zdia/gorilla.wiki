@@ -12,6 +12,7 @@ Webserver einbinden httptcld
 * Tk und Ttk konsequent trennen
 * Code trennen in Funktionalität und Präsentation, d.h. Programmfunktionalität als reines TCL-Programm, sollte auch auf der command line funktionieren, und der GUI-Präsentation, die Tk sein kann, aber auch Aqua/Cocoa, Gtk oder WxWidget:
 die Klicks rufen etwas auf und erhalten etwas
+* the Linux version needs face lifting ... with _gnocl_ Tcl can bind GTk as a windowing library. It works fine with Xfce on a Slackware Linux (Zenwalk 6.2). There is a gtk-osx porting, too. Porting gnocl to MacOSX would be a great step... see http://github.com/zdia/gnocl/wikis
 
 h4. Done
 
