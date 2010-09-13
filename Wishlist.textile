@@ -16,6 +16,6 @@ Thanks for a great little program.
 
 PS - Apple recently relaxed the "interpreted code" limits, but the change may not be sufficient for PWGorilla.
 
-p((. _You could help me if you would send me a mail with a conflict report or, better, two sample databases with conflict potential and then we will see what can be done._
+p((. _You could help me if you would send me a mail with a conflict report or, better, two sample databases with conflict potential and then we will see what can be done._ (zdia 22.06.2010)
 
 <hr>
