@@ -33,6 +33,9 @@ The standalone versions in the Download directory don't need any installation. T
 
 h2. Versions:
 
+- 1.5.3.3 (in work) := * minor bugfixes
+* added new documetation system: Hypertext Help System by Keith Vetter
+
 -  1.5.3.2 := * added ViewLogin menuitem to enable easy synchronization when merging two databases
 * workaround for mac command shortcut crash
 * added checkbutton in Preferences:Display:Show Gorilla icon
