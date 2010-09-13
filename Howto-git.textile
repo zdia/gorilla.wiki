@@ -1,0 +1,1 @@
+Eine Kurzanleitung nach dem Buch "Pro Git" von Scott Chacon
