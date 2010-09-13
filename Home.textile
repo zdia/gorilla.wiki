@@ -1,6 +1,6 @@
 p{color:red}. In Bearbeitung ...
 
-h3. Description
+h2. Description
 
 *Password Gorilla - a cross-platform password manager*
 
