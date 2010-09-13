@@ -1,9 +1,10 @@
 * win registry
-* Im Programm Sprache wählen...
+* Schrift-Layout (für Mac: Preferences-Menü)
 * Beim Eintippen Fokus unbedingt auf Eingabefeld lassen, sonst tippt man das Passwort sonstwohin!
 * Startroutinen: Falscher Aufruf: usage ..., Gibt es wish? Starkit...
 * Plattformabhängigkeiten Windows
-* In Applet verwandeln  - aber Sicherheitsaspekte!!!
+* In Applet verwandeln  - aber Sicherheitsaspekte!!! oder:
+Webserver einbinden httptcld
 * help.txt ins Deutsche übersetzen und mit Hypertext Funktionalität
 * Drag and Drop Funktionalität noch nicht machbar...
 * setmenustate all disabled -> überprüfen auskommentieren
@@ -11,3 +12,8 @@
 * OpenDatabase beim ersten Mal: Beenden, sonst: etwa in New: Abbrechen
 * Farbigkeit
 * Tk und Ttk konsequent trennen
+
+h4. Done
+
+* _Im Programm Sprache wählen..._
+Sprache wird je nach Systemvoreinstellung gewählt. Die Spracheinstellung wird in der gorillarc gespeichert und steht nach dem nächsten Neustart zur Verfügung
