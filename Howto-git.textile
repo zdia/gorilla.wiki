@@ -38,15 +38,21 @@ und den Zweig löschen
 git branch -d testing
 
 
-Lokales Tagging
-git tag -a version -m "Text zur Version"
-git log --pretty=oneline bequemes Listing der commit history
+h3. Lokales Tagging
+
+*git tag -a version -m "Text zur Version"*
+
+h3. Commit history
+
+pre. git log --pretty=oneline
+
+pre. git log --date=short --pretty=format:"%ad: %s" --since="4 month ago"
 
 h3. Upload
 
-Alle lokalen tags auf den Server laden: 
+Alle lokalen tags auf den Server laden: *git push origin ==--==tags*
 
-pre. git push origin --tags
+Einen einzelnen tag auf den Server laden: *git push origin tag _tagname_*
 
 h3. Löschen
 
