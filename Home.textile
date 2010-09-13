@@ -36,4 +36,4 @@ h2. Versions:
 -  1.5.3 := * MacOSX version uses Tk Cocoa styled application menu
 * the encryption algorithms are 64bit proof
 * variable font sizes and
-* multilanguage support possible (for the moment only English and German is available)
+* multilanguage support possible (v. 1.5.3.1 English, Russian and German)
