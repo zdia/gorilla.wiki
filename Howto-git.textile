@@ -2,7 +2,7 @@ Eine Kurzanleitung nach dem Buch "Pro Git" von Scott Chacon
 
 h2. Zu einem Projekt beitragen
 
-John und Jessica sind ein kleines privates Team, die Schreibzugang zu einem Server-Repository haben.
+John und Jessica sind ein kleines privates Team, die Schreibzugang mit push zu einem Server-Repository haben.
 
 John und Jessica holen sich das Server-Repository auf ihren Rechner, etwa:
 
@@ -12,10 +12,45 @@ Dann wird lokal am Code gearbeitet:
 
 git commit -am "Code Example"
 
+auf den Server in den Hauptast laden:
+git push origin master
+
+git zeigt einen Fehler an, wenn ein push versucht wird, und der lokale Klon nicht mit dem Server synchron ist. Dann muss der Klon zuerst aktualisiert werden, wobei der lokale Zweig __master__ mit dem Server-Zweig __origin/master__ synchronisiert wird.
+git fetch origin
+git merge origin/master
+
+Jetzt ist der lokale Klon auf dem neuesten Stand und Änderungen können hochgeladen werden:
+
+git push origin master
+
+Wenn Jessica nicht weiß, ob der Code auf dem Server geändert worden ist, und darüber vor einem __push__ Auskunft haben möchte, holt sie sich die __commit history__:
+git log --no-merges origin/master
+Erzeuge einen branch und mache ihn zum aktuellen:
 git checkout -b testing
+auf den Server wird der Zweig kopiert mit
+git push origin testing
+Code in den master-Zweig einpflegen:
+master zum aktuellen Zweig machen
 git checkout master
+den Zweig testing mit dem Hauptast master zusammenführen
 git merge testing
+und den Zweig löschen
 git branch -d testing
+
+
+Lokales Tagging
+git tag -a version -m "Text zur Version"
+git log --pretty=oneline bequemes Listing der commit history
+
+für den Server:
+git push origin __tag__
+
+
+Uploading your own package can currently only be done via the flash on the site. We are looking for a way to offer command-line uploading. If you're just using git-archive, you could just push up a tag and the site will generate zip/tapball files for the tag automatically.
+
+Downloading, on the other hand, should be possible via the command line. Automated packages show up with URLs like http://github.com/tekkub/cork/tarball/master Packages you uploaded would show up with URLs like http:// cloud.github.com/downloads/pjhyett/blackjax/blackjax.jpg
+
+
 
 
 h2. Ein Projekt verwalten
