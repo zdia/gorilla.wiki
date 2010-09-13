@@ -2,11 +2,11 @@ Eine Kurzanleitung nach dem Buch "Pro Git" von Scott Chacon
 
 h2. Zu einem Projekt beitragen
 
-John und Jessica sind ein kleines privates Team, die Schreibzugang mit push zu einem Server-Repository haben.
+Ausgangsbasis: ein kleines privates Team, deren Mitglieder Schreibzugang mit push zu einem Server-Repository haben.
 
-John und Jessica holen sich das Server-Repository auf ihren Rechner, etwa:
+Die Mitglieder holen sich das Server-Repository auf ihren Rechner, etwa:
 
-$ git clone john@githost:simplegit.git
+*git clone git@github.com:zdia/gorilla.git*
 
 Dann wird lokal am Code gearbeitet:
 
@@ -47,13 +47,13 @@ git push origin __tag__
 
 h3. Löschen
 
-einen ??lokalen branch?? löschen:  *git branch -d <branchname>*
+einen ??lokalen branch?? löschen:  *git branch -d _branchname_*
 
-einen ??lokalen tag?? löschen: *git tag -d <tagname>*
+einen ??lokalen tag?? löschen: *git tag -d _tagname_*
 
-einen ??remote branch?? löschen: *git push origin :<branchname>*
+einen ??remote branch?? löschen: *git push origin :_branchname_*
 
-einen ??remote tag?? löschen: *git push origin :<tagname>*
+einen ??remote tag?? löschen: *git push origin :_tagname_*
 
 h3. upload/download
 
