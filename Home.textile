@@ -1,47 +1,8 @@
-Welcome to the gorilla wiki!
-
 p{color:red}. In Bearbeitung ...
 
- [ Quellcode: password-gorilla  ]
-Paket: password-gorilla (1.4-4.1)
-Links für password-gorilla
-Debian-Ressourcen:
+h3. Description
 
-    * Fehlerberichte
-    * Entwicklerinformationen (PTS)
-    * Debian-Changelog
-    * Copyright-Datei
-    * Debian Patch-Nachverfolger
-
-Quellcode-Paket password-gorilla herunterladen:
-
-    * [password-gorilla_1.4-4.1.dsc]
-    * [password-gorilla_1.4.orig.tar.gz]
-    * [password-gorilla_1.4-4.1.diff.gz]
-
-Betreuer:
-
-    * Patrick Schoenfeld (QS-Seite) 
-
-Externe Ressourcen:
-
-    * Homepage [www.fpx.de]
-
-Ähnliche Pakete:
-
-    * fpm2
-    * mypasswordsafe
-    * kwalletmanager
-    * synergy
-    * sshpass
-    * libpath-class-perl
-    * anon-proxy
-    * chiark-really
-    * usepackage
-    * gddrescue
-    * tclex
-
-a cross-platform password manager
+Password Gorilla - a cross-platform password manager
 
 The Password Gorilla helps you manage your logins. It stores all your user names and passwords, along with login information and other notes, in a securely encrypted file. A single "master password" is used to protect the file. This way, you only need to remember the single master password, instead of the many logins that you use.
 
@@ -51,39 +12,13 @@ The convenience of Password Gorilla allows you to choose different, non-intuitiv
 
 Password Gorilla is a tcl/tk application which can run on Linux and Windows, and the files written are supposed to be compatible between platforms. This is important for collaboration in heterogenous environments.
 
-Markierungen: Rolle: Programm, Zweck: Hilfswerkzeug, Sicherheit: Authentisierung, Zweck: Anmeldung
-Andere Pakete mit Bezug zu password-gorilla
+The generated database is compatible to Password Safe 3.2 databases.
 
-    * hängt ab von
+Password Gorilla depends on __tcl/tk version 8.5__ and __itcl__
 
-	
+Source Code: "Password Gorilla":http://github.com/zdia/gorilla/tree/master
+Version: 1.5 beta
 
-    * empfiehlt
+Send bugs and issues to http://github.com/zdia/gorilla/issues
 
-	
-
-    * schlägt vor
-
-    *
-
-      dep: bwidget
-          Widgeterweiterung für Tcl/Tk 
-
-    *
-
-      dep: itcl3
-          [incr Tcl] OOP extension for Tcl - run-time files 
-
-    *
-
-      dep: tcllib
-          the Standard Tcl Library 
-
-    *
-
-      dep: tk8.5
-          Das Tk-Toolkit für Tcl und X11, v8.5 - Laufzeit-Dateien 
-
-password-gorilla herunterladen
-Download für alle verfügbaren Architekturen Architektur 	Paketgröße 	Größe (installiert) 	Dateien
-all 	109,3 kB	516 kB 	[Liste der Dateien] 
+For version 1.48 see: "":http://www.fpx.de
