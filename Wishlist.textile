@@ -1,4 +1,3 @@
-
 1) I preferred the previous icon with the cute gorilla, was so unique.
 
 p((. _You mean starting the windows gorilla? V. 1.5.3.1 will have the gorilla ..._ (zdia)
@@ -10,3 +9,8 @@ p((.. _I'm sorry. Apple is rigid in this point:_ (zdia)
 bq. “No interpreted code may be downloaded and used in an Application except for code that is interpreted and run by Apple’s Published APIs and builtin interpreter(s)… An Application may not itself install or launch other executable code by any means, including without limitation through the use of a plug-in architecture, calling other frameworks, other APIs or otherwise.”
 
 <hr>
+
+One feature I would like to request is a way to compare two "login entries".  I wish for this the most after a merge and I have a listed conflict.  I'd like to be able to see side by side all the data in the two conflicting entries so that I can decide what to do, delete one, merge some data manually between them, etc.  This could be part of the "details" window after a merge and it would probably work out ok.
+Thanks for a great little program.
+
+PS - Apple recently relaxed the "interpreted code" limits, but the change may not be sufficient for PWGorilla.
