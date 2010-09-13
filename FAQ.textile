@@ -1,0 +1,3 @@
+h3. How to clear the database history?
+
+Just push the _Clear_ button in the Preferences:General notebook tab or delete the lines beginning with _lru=_ in the gorillarc. The next time you start _Password Gorilla_ the history is clear.
