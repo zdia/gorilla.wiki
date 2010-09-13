@@ -56,3 +56,7 @@ p. 4) There have been instances where I would have liked to have had a "lock now
 p((. _Added menuitem "Security:Lock Now". See 1.5.3.2_ (zdia 26.7.10)
 
 <hr>
+
+5) “Proper” (clipboard-less) interoperation with GnuPG v2: GnuPG 2 was quite a shock. I appreciate the security in avoiding the clipboard, but the appropriate method for passing passwords from the manager to gnupg isn’t clear. The suggestion is that the pinentry API  is “easily” adapted. I looked around the manual and didn’t get any idea how to do that, however. Hopefully, you will be able to do it. (BTW, even with —no-grab, pinentry woudn’t accept clipboard data on my system, so having another channel would be valuable, even if that works for most people.)
+
+<hr>
