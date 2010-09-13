@@ -45,11 +45,17 @@ git log --pretty=oneline bequemes Listing der commit history
 für den Server:
 git push origin __tag__
 
-einen *remote branch* löschen:
-git push origin :branch
+h3. Löschen
 
-einen *remote tag* löschen:
-git push origin :tag
+einen ??lokalen branch?? löschen:  *git branch -d <branchname>*
+
+einen ??lokalen tag?? löschen: *git tag -d <tagname>*
+
+einen ??remote branch?? löschen: *git push origin :<branchname>*
+
+einen ??remote tag?? löschen: *git push origin :<tagname>*
+
+h3. upload/download
 
 Uploading your own package can currently only be done via the flash on the site. We are looking for a way to offer command-line uploading. If you're just using git-archive, you could just push up a tag and the site will generate zip/tapball files for the tag automatically.
 
