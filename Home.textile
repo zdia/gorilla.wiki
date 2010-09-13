@@ -34,7 +34,8 @@ The standalone versions in the Download directory don't need any installation. T
 h2. Versions:
 
 - 1.5.3.3 (in work) := * minor bugfixes
-* added new documetation system: Hypertext Help System by Keith Vetter
+* added new documentation system: Hypertext Help System by Keith Vetter
+* using critcl password key stretching was optimized with compiled sha256 libraries for win32, linux 32/64bit, i686-apple-darwin10 (16 to 40 times faster opening)
 
 -  1.5.3.2 := * added ViewLogin menuitem to enable easy synchronization when merging two databases
 * workaround for mac command shortcut crash
