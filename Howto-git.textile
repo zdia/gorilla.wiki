@@ -1,60 +1,44 @@
-Eine Kurzanleitung nach dem Buch "Pro Git" von Scott Chacon
+Hints taken from Scott Chacon's  book "Pro Git"
 
-h2. Zu einem Projekt beitragen
+h2. Working in a small project
 
-Ausgangsbasis: ein kleines privates Team, deren Mitglieder Schreibzugang mit push zu einem Server-Repository haben.
+To get the server repository: *git clone git@github.com:zdia/gorilla.git*
 
-Die Mitglieder holen sich das Server-Repository auf ihren Rechner, etwa:
+To fix local changes: *git commit -am "My commit description"*
 
-*git clone git@github.com:zdia/gorilla.git*
+Before you upload your changes it is necessary to synchronize the local clone with the server repository:
 
-Dann wird lokal am Code gearbeitet:
+*git fetch origin*
+*git merge origin/_branchname_*
 
-git commit -am "Code Example"
+To upload the changes to the server into the branch _master_: *git push origin master*
 
-auf den Server in den Hauptast laden:
-git push origin master
+You want to know before you push if there is any change on the server and so you get at first the commit history: *git log ==--==no-merges origin/master*
 
-git zeigt einen Fehler an, wenn ein push versucht wird, und der lokale Klon nicht mit dem Server synchron ist. Dann muss der Klon zuerst aktualisiert werden, wobei der lokale Zweig __master__ mit dem Server-Zweig __origin/master__ synchronisiert wird.
-git fetch origin
-git merge origin/master
+To create a branch or make it the actual: *git checkout -b _branchname_*
 
-Jetzt ist der lokale Klon auf dem neuesten Stand und Änderungen können hochgeladen werden:
+To upload a branch onto the server: *git push origin _branch_*
 
-git push origin master
+To make a branch the actual: *git checkout _branchname_*
 
-Wenn Jessica nicht weiß, ob der Code auf dem Server geändert worden ist, und darüber vor einem __push__ Auskunft haben möchte, holt sie sich die __commit history__:
-git log --no-merges origin/master
-Erzeuge einen branch und mache ihn zum aktuellen:
-git checkout -b testing
-auf den Server wird der Zweig kopiert mit
-git push origin testing
-Code in den master-Zweig einpflegen:
-master zum aktuellen Zweig machen
-git checkout master
-den Zweig testing mit dem Hauptast master zusammenführen
-git merge testing
-und den Zweig löschen
-git branch -d testing
+To merge a branch with the actual checkout branch: *git merge _branchname_*
+
+To delete a branch: *git branch -d testing*
+
+To get the commit history: 
+*git log ==--==pretty=oneline*
+*git log ==--==date=short ==--==pretty=format:"%ad: %s" ==--==since="4 month ago"*
 
 
-h3. Lokales Tagging
+h3. Tagging: 
 
-*git tag -a version -m "Text zur Version"*
+To create a tag: *git tag -a _commitkey_ -m "tag description"*
 
-h3. Commit history
+To push all tags to the server: *git push origin ==--==tags*
 
-pre. git log --pretty=oneline
+To push one tag to the server: *git push origin tag _tagname_*
 
-pre. git log --date=short --pretty=format:"%ad: %s" --since="4 month ago"
-
-h3. Upload
-
-Alle lokalen tags auf den Server laden: *git push origin ==--==tags*
-
-Einen einzelnen tag auf den Server laden: *git push origin tag _tagname_*
-
-h3. Löschen
+h3. Deleting
 
 einen ??lokalen branch?? löschen:  *git branch -d _branchname_*
 
@@ -63,15 +47,6 @@ einen ??lokalen tag?? löschen: *git tag -d _tagname_*
 einen ??remote branch?? löschen: *git push origin :_branchname_*
 
 einen ??remote tag?? löschen: *git push origin :_tagname_*
-
-h3. upload/download
-
-Uploading your own package can currently only be done via the flash on the site. We are looking for a way to offer command-line uploading. If you're just using git-archive, you could just push up a tag and the site will generate zip/tapball files for the tag automatically.
-
-Downloading, on the other hand, should be possible via the command line. Automated packages show up with URLs like http://github.com/tekkub/cork/tarball/master Packages you uploaded would show up with URLs like http:// cloud.github.com/downloads/pjhyett/blackjax/blackjax.jpg
-
-
-
 
 h2. Ein Projekt verwalten
 
