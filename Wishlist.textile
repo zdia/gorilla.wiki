@@ -10,7 +10,12 @@ bq. “No interpreted code may be downloaded and used in an Application except f
 
 <hr>
 
-One feature I would like to request is a way to compare two "login entries".  I wish for this the most after a merge and I have a listed conflict.  I'd like to be able to see side by side all the data in the two conflicting entries so that I can decide what to do, delete one, merge some data manually between them, etc.  This could be part of the "details" window after a merge and it would probably work out ok.
+3) One feature I would like to request is a way to compare two "login entries".  I wish for this the most after a merge and I have a listed conflict.  I'd like to be able to see side by side all the data in the two conflicting entries so that I can decide what to do, delete one, merge some data manually between them, etc.  This could be part of the "details" window after a merge and it would probably work out ok.
+
 Thanks for a great little program.
 
 PS - Apple recently relaxed the "interpreted code" limits, but the change may not be sufficient for PWGorilla.
+
+p((. _You could help me if you would send me a mail with a conflict report or, better, two sample databases with conflict potential and then we will see what can be done._
+
+<hr>
