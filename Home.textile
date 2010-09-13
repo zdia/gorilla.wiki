@@ -10,15 +10,16 @@ If you want to log in to a service or Web site, the Password Gorilla copies your
 
 The convenience of Password Gorilla allows you to choose different, non-intuitive passwords for each service. An integrated random password generator can provide one-time passwords, tunable to various services' policies.
 
-Password Gorilla is a tcl/tk application which can run on Linux, Windows and Mac OS X. The source files written are supposed to be compatible between platforms. They are tested to run on Linux kernel <= 2.6.30.5, Windows XP, Windows 7 and Mac OS X 10.6. So it is possible to work with this password manager in heterogenous environments. The Password Gorilla generated database is besides compatible to Password Safe 3.2 databases.
+Password Gorilla is a Tcl/Tk application which can run on Linux, Windows and Mac OS X. The source files written are supposed to be compatible between platforms. They are tested to run on Linux kernel <= 2.6.30.5, Windows XP, Windows 7 and Mac OS X 10.6. So it is possible to work with this password manager in heterogenous environments. The Password Gorilla generated database is besides compatible to actual Password Safe 3.2 databases.
 
-Starkits for Linux, Mac OS X and Windows are "available":http://github.com/zdia/gorilla/downloads for those who do not want to install a full Tcl/Tk environment on their computer.
+Executable Starkits for Linux, Mac OS X and Windows are "available":http://github.com/zdia/gorilla/downloads for those who do not want to install a full Tcl/Tk environment on their computer.
 
 *Please pay attention*: Password Gorilla depends on __Tcl/Tk version 8.5__ and the package __itcl__ which is already integrated in the "ActiveState Tcl/Tk":http://downloads.activestate.com/ActiveTcl/Linux/8.5.8/ActiveTcl8.5.8.0.291595-linux-ix86-threaded.tar.gz binary.
 
 Source Code: "Password Gorilla":http://github.com/zdia/gorilla/tree/master
-Version: 1.5b
 
-You can send bugs and issues "here":http://github.com/zdia/gorilla/issues
+You can find a tarball, alternatively a zipball, of the source code with the actual release at "http://github.com/zdia/gorilla/downloads":http://github.com/zdia/gorilla/downloads
+
+You can send bugs and issues to "http://github.com/zdia/gorilla/issues":http://github.com/zdia/gorilla/issues
 
 Look "here":http://www.fpx.de for Gorilla Password version 1.48
