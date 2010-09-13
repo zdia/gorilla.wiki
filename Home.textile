@@ -1,4 +1,3 @@
-
 h2. Description
 
 *Password Gorilla - a cross-platform password manager*
@@ -9,7 +8,7 @@ If you want to log in to a service or Web site, the Password Gorilla copies your
 
 The convenience of Password Gorilla allows you to choose different, non-intuitive passwords for each service. An integrated random password generator can provide one-time passwords, tunable to various services' policies.
 
-Password Gorilla is a Tcl/Tk application which can run on Linux, Windows and Mac OS X. The source files written are supposed to be compatible between platforms. They are tested to run on Linux kernel <= 2.6.30.5, Windows XP, Windows 7 and Mac OS X 10.6. So it is possible to work with this password manager in heterogenous environments. The Password Gorilla generated database is besides compatible to actual Password Safe 3.2 databases.
+Password Gorilla is a Tcl/Tk application which can run on Linux, Windows and Mac OS X. The source files written are supposed to be compatible between platforms. They are tested to run on Linux kernel <= 2.6.30.5, Windows XP, Windows 7 and Mac OS X 10.6. So it is possible to work with this password manager in heterogenous environments. The Password Gorilla generated database is besides compatible to actual Password Safe 3.2 databases. The password is _SHA256_ protected and the database contents are encrypted with Bruce Schneier's _Twofish_  algorithm. Brute force attacks are prevented by _key stretching_.
 
 Executable Starkits for Linux, Mac OS X and Windows are "available":http://github.com/zdia/gorilla/downloads for those who do not want to install a full Tcl/Tk environment on their computer.
 
@@ -25,4 +24,7 @@ For Password Gorilla version 1.48 look at "http://www.fpx.de":http://www.fpx.de
 
 h2. Versions:
 
-1.5.3
+-  1.5.3 := * MacOSX version uses Tk Cocoa styled application menu
+* the encryption algorithms are 64bit proof
+* variable font sizes and
+* multilanguage support possible (for the moment only English and German is available)
