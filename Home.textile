@@ -24,8 +24,6 @@ You can find a tarball, alternatively a zipball, of the source code with the act
 
 For bugs and issues, please login to "github":http://github.com/zdia/gorilla/issues. Macintosh users can also leave a message "here":http://www.scherello.de/gorilla/
 
-For Password Gorilla version 1.48 look at "http://www.fpx.de":http://www.fpx.de
-
 h2. Dependencies
 
 For the moment your Tcl/Tk environment should have installed *Itcl* and *Tk 8.5*.
@@ -33,16 +31,21 @@ The standalone versions in the Download directory don't need any installation. T
 
 h2. Versions:
 
-- 1.5.3.4 (in work) := * Added menuitem _Browse to URL_
+h4. 1.5.3.4 (in work)
+
+* Added menuitem _Open URL_
 * changed modal _Edit Login_ dialogs to non-modal dialogs
+* Encryption with Twofish algorithm speeded up by using _critcl_
 
-- 1.5.3.3 := * minor bugfixes
+h4. 1.5.3.3 (released Tue Sep 7 2010)
+
+* minor bugfixes
 * added new documentation system: Hypertext Help System by Keith Vetter
-* using critcl password key stretching was optimized with compiled sha256 libraries for win32, linux 32/64bit, i686-apple-darwin10 (16 to 40 times faster opening)    
+* password key stretching was optimized with compiled sha256 libraries for win32, linux 32/64bit, i686-apple-darwin10 (16 to 40 times faster opening) _using critcl_
 
-p>. <small>Tue Sep 7 2010</small>
+h4. 1.5.3.2
 
--  1.5.3.2 := * added ViewLogin menuitem to enable easy synchronization when merging two databases
+* added ViewLogin menuitem to enable easy synchronization when merging two databases
 * workaround for mac command shortcut crash
 * added checkbutton in Preferences:Display:Show Gorilla icon
 * added menuitem Security:LockNow
@@ -51,7 +54,9 @@ p>. <small>Tue Sep 7 2010</small>
 * testing existence of  files in OpenDialog combobox
 * fixing treeview font resizing issue
 
--  1.5.3 := * MacOSX version uses Tk Cocoa styled application menu
+h4. 1.5.3
+
+* MacOSX version uses Tk Cocoa styled application menu
 * the encryption algorithms are 64bit proof
 * variable font sizes and
 * multilanguage support possible (v. 1.5.3.1 English, Russian and German)
