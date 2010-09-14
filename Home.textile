@@ -29,13 +29,14 @@ h2. Dependencies
 For the moment your Tcl/Tk environment should have installed *Itcl* and *Tk 8.5*.
 The standalone versions in the Download directory don't need any installation. They can be run out of the box.
 
-h2. Versions:
+h2. Versions
 
 h4. 1.5.3.4 (in work)
 
 * Added menuitem _Open URL_
 * changed modal _Edit Login_ dialogs to non-modal dialogs
 * Encryption with Twofish algorithm speeded up by using _critcl_
+* Balloon help integrated
 
 h4. 1.5.3.3 (released Tue Sep 7 2010)
 
