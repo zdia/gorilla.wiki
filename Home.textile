@@ -36,6 +36,7 @@ p.
 h4. 1.5.3.4 (in work)
 
 * Added menuitem _Open URL_
+* Option to automatically copy username to clipboard upon open of a URL
 * changed modal _Edit Login_ dialogs to non-modal dialogs
 * Encryption with Twofish algorithm speeded up by using _critcl_
 * Balloon help integrated
