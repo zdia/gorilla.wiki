@@ -31,8 +31,7 @@ The standalone versions in the Download directory don't need any installation. T
 
 h2. Versions
 
-p.
-h4. 1.5.3.4 (in work)
+h3. 1.5.3.4 (in work)
 
 * Added menuitem _Open URL_
 * Option to automatically copy username to clipboard upon open of a URL
