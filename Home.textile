@@ -31,6 +31,7 @@ The standalone versions in the Download directory don't need any installation. T
 
 h2. Versions
 
+
 h4. 1.5.3.4 (in work)
 
 * Added menuitem _Open URL_
@@ -38,6 +39,7 @@ h4. 1.5.3.4 (in work)
 * changed modal _Edit Login_ dialogs to non-modal dialogs
 * Speeded up encryption with Twofish algorithm by using _critcl_
 * Balloon help integrated
+* MacOSX versions are now built with tclkit-8.5.9-universal
 
 h4. 1.5.3.3 (released Tue Sep 7 2010)
 
