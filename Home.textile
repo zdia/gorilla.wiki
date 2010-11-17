@@ -64,3 +64,10 @@ h4. 1.5.3
 * the encryption algorithms are 64bit proof
 * variable font sizes and
 * multilanguage support possible (v. 1.5.3.1 English, Russian and German)
+
+*Plans for the future*
+
+* Drag and drop
+* Import of csv files
+* Using the OO facilities of Tcl/Tk 8.6
+
