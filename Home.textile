@@ -70,4 +70,4 @@ h4. 1.5.3
 * Drag and drop
 * Import of csv files
 * Using the OO facilities of Tcl/Tk 8.6
-
+* Adding tcltest package
