@@ -43,9 +43,8 @@ Cross compiling for Windows using Xmingwin
 Source: f32-critcl.tcl 
 Library: f32-critcl.dll
 
-h3. MacOSX
-
 The library will be renamed to:
 
 _f32-Windows-x86.dll_
 
+h3. MacOSX
