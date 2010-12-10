@@ -1,13 +1,13 @@
 h2. Example: Creating a shared library f32 for the Twofish algorithm
 
-*Preparation:*
+h3. Preparation:
 
 Download the critcl files:
 
 http://www.equi4.com/pub/sk/critcl2.kit
 http://www.equi4.com/pub/sk/critcl.kit
 
-*Action:*
+h3. Action:
 
 tclkit-executable-name critcl2.kit -lib f32-critcl.tcl
 
@@ -22,18 +22,11 @@ We rename the library to:
 
 _f32-Linux-x86.so_
 
-$ cat /usr/local/bin/cross
-   PATH=/usr/local/Xmingwin/i386mingw32msvc/bin:$PATH
-   export PATH
-   exec $@
+h3. Cross compiling a Windows library:
 
-Then, you can compile using the usual Critcl package (or library) building commands:
+Xmingw offers cross compiling on a Unix host. So we install it and inform Critcl about the cross-compile environment, e.g.:
 
-   $ cross critcl -pkg blowfish
-   Cross compiling for Windows using Xmingwin
-   Source: blowfish.tcl
-   Library: blowfish.dll
-   Package: lib/blowfish
+bc. export PATH="~/mingw32/i386-mingw32/bin:$PATH"
 
 Note:
 
@@ -47,6 +40,7 @@ bc. $ tclkit critcl.kit -lib f32-critcl
 Cross compiling for Windows using Xmingwin
 Source: f32-critcl.tcl 
 Library: f32-critcl.dll
+
 
 The library will be renamed to:
 
