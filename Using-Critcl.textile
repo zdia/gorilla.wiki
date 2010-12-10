@@ -1,7 +1,26 @@
-example: creating a shared library f32
+h2. Example: Creating a shared library f32 for the Twofish algorithm
+
+*Preparation:*
+
+Download the critcl files:
+
 http://www.equi4.com/pub/sk/critcl2.kit
+http://www.equi4.com/pub/sk/critcl.kit
+
+*Action:*
 
 tclkit-executable-name critcl2.kit -lib f32-critcl.tcl
+
+e.g.:
+
+bc. $ tclkit critcl2.kit -lib f32-critcl
+Target:   ix86-linux
+Source:   f32-critcl.tcl 
+Library:  f32-critcl.so
+
+We rename the library to:
+
+_f32-Linux-x86.so_
 
 $ cat /usr/local/bin/cross
    PATH=/usr/local/Xmingwin/i386mingw32msvc/bin:$PATH
@@ -17,15 +36,19 @@ Then, you can compile using the usual Critcl package (or library) building comma
    Package: lib/blowfish
 
 Note:
+
 bc. tclkit critcl2.kit -lib f32-critcl.tcl 
 
 will not recognize the mingw compiler.
 
-But critcl works:
+But critcl.kit works:
 
 bc. $ tclkit critcl.kit -lib f32-critcl
 Cross compiling for Windows using Xmingwin
 Source: f32-critcl.tcl 
 Library: f32-critcl.dll
 
+The library will be renamed to:
+
+_f32-Windows-x86.dll_
 
