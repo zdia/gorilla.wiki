@@ -48,3 +48,16 @@ The library will be renamed to:
 _f32-Windows-x86.dll_
 
 h3. MacOSX
+
+We have to work on a Mac. We need three files from our Linux host:
+
+*tclkit-darwin-univ-aqua
+*critcl.kit
+*f32-critcl.tcl
+
+Then we can create the Mac version:
+
+bc. $ ./tclkit-darwin-univ-aqua critcl.kit -lib f32-critcl.tcl 
+Source: f32-critcl.tcl 
+Library: f32-critcl.dylib
+
