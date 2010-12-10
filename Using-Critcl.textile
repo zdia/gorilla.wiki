@@ -51,9 +51,9 @@ h3. MacOSX
 
 We have to work on a Mac. We need three files from our Linux host:
 
-*tclkit-darwin-univ-aqua
-*critcl.kit
-*f32-critcl.tcl
+* tclkit-darwin-univ-aqua
+* critcl.kit
+* f32-critcl.tcl
 
 Then we can create the Mac version:
 
