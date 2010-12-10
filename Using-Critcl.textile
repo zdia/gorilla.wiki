@@ -1,5 +1,7 @@
 h2. Example: Creating a shared library f32 for the Twofish algorithm
 
+p.  
+
 h3. Preparation:
 
 Download the critcl files:
@@ -41,6 +43,7 @@ Cross compiling for Windows using Xmingwin
 Source: f32-critcl.tcl 
 Library: f32-critcl.dll
 
+h3. MacOSX
 
 The library will be renamed to:
 
