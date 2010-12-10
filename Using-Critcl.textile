@@ -1,0 +1,31 @@
+example: creating a shared library f32
+http://www.equi4.com/pub/sk/critcl2.kit
+
+tclkit-executable-name critcl2.kit -lib f32-critcl.tcl
+
+$ cat /usr/local/bin/cross
+   PATH=/usr/local/Xmingwin/i386mingw32msvc/bin:$PATH
+   export PATH
+   exec $@
+
+Then, you can compile using the usual Critcl package (or library) building commands:
+
+   $ cross critcl -pkg blowfish
+   Cross compiling for Windows using Xmingwin
+   Source: blowfish.tcl
+   Library: blowfish.dll
+   Package: lib/blowfish
+
+Note:
+bc. tclkit critcl2.kit -lib f32-critcl.tcl 
+
+will not recognize the mingw compiler.
+
+But critcl works:
+
+bc. $ tclkit critcl.kit -lib f32-critcl
+Cross compiling for Windows using Xmingwin
+Source: f32-critcl.tcl 
+Library: f32-critcl.dll
+
+
