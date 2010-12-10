@@ -1,6 +1,6 @@
 h2. Example: Creating a shared library f32 for the Twofish algorithm
 
-p.  
+The C code for the extension is in the file _f32-critcl.tcl_
 
 h3. Preparation:
 
