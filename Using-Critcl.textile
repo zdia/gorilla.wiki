@@ -61,3 +61,6 @@ bc. $ ./tclkit-darwin-univ-aqua critcl.kit -lib f32-critcl.tcl
 Source: f32-critcl.tcl 
 Library: f32-critcl.dylib
 
+which will be renamed to:
+
+_f32-Darwin-x86.dylib_
