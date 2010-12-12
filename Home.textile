@@ -39,7 +39,7 @@ The standalone versions in the Download directory don't need any installation. T
 
 h2. Versions
  
-*1.5.3.4 (testing phase)*
+*1.5.3.4 (released Sun Dec 12 2010)* <font color="red">_for download see note above_</font>
 
 * Added menuitem _Open URL_
 * Option to automatically copy username to clipboard upon open of a URL
@@ -76,6 +76,6 @@ h4. 1.5.3
 *Plans for the future*
 
 * Drag and drop
-* Import of csv files
+* Import and export with csv files
 * Using the OO facilities of Tcl/Tk 8.6
 * Adding tcltest package
