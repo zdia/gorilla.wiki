@@ -4,7 +4,7 @@ h2. Description
 
 h3. <font color="red">Note: </font>As it is actually impossible to upload the executables into the github download folder, please, use the following download site:
 
-*<center>http://zdia.de/packages/gorilla/</center>*
+*<center>"http://zdia.de/packages/gorilla/":http://zdia.de/packages/gorilla/</center>*
 
 * gorilla1534-universal.zip (MacOSX)
 * gorilla1534.bin (Linux)
