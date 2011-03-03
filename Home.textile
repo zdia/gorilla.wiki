@@ -2,14 +2,6 @@ h2. Description
 
 *Password Gorilla - a cross-platform password manager*
 
-h3. <font color="red">Note: </font>As it is actually impossible to upload the executables into the github download folder, please, use the following download site:
-
-*<center>"http://zdia.de/packages/gorilla/":http://zdia.de/packages/gorilla/</center>*
-
-* gorilla1534-universal.zip (MacOSX)
-* gorilla1534.bin (Linux)
-* gorilla1534.exe (Windows)
-
 The Password Gorilla helps you manage your logins. It stores all your user names and passwords, along with login information and other notes, in a securely encrypted file. A single "master password" is used to protect the file. This way, you only need to remember the single master password, instead of the many logins that you use.
 
 If you want to log in to a service or Web site, the Password Gorilla copies your user name and password to the clipboard, so that you can easily paste it into your Web browser or other application. Because the password does not appear on the screen, Password Gorilla is safe to use in the presence of others.
@@ -17,6 +9,10 @@ If you want to log in to a service or Web site, the Password Gorilla copies your
 The convenience of Password Gorilla allows you to choose different, non-intuitive passwords for each service. An integrated random password generator can provide one-time passwords, tunable to various services' policies.
 
 Password Gorilla is a Tcl/Tk application which can run on Linux, Windows and Mac OS X. The source files written are supposed to be compatible between platforms. They are tested to run on Linux kernel <= 2.6.30.5, Windows XP, Windows 7 and Mac OS X 10.6. So it is possible to work with this password manager in heterogenous environments. The Password Gorilla generated database is besides compatible to actual Password Safe 3.2 databases. The password is _SHA256_ protected and the database contents are encrypted with Bruce Schneier's _Twofish_  algorithm. Brute force attacks are prevented by _key stretching_.
+
+A help file (English) is integrated.
+
+*Standalone versions*
 
 Executable Starkits for Linux, Mac OS X and Windows are "available":http://github.com/zdia/gorilla/downloads for those who do not want to install a full Tcl/Tk environment on their computer.
 
@@ -30,6 +26,8 @@ Interested in Tcl/Tk? Look at this "site":http://www.tcl.tk/software/tcltk/
 
 You can find a tarball, alternatively a zipball, of the source code with the actual release at "http://github.com/zdia/gorilla/downloads":http://github.com/zdia/gorilla/downloads
 
+Older versions you can find on the following site: "http://zdia.de/packages/gorilla/":http://zdia.de/packages/gorilla/
+
 For bugs and issues, please login to "github":http://github.com/zdia/gorilla/issues. Macintosh users can also leave a message "here":http://www.scherello.de/gorilla/
 
 h2. Dependencies
@@ -38,8 +36,14 @@ For the moment your Tcl/Tk environment should have installed *Tk 8.5*.
 The standalone versions in the Download directory don't need any installation. They can be run out of the box.
 
 h2. Versions
- 
-*1.5.3.4 (released Sun Dec 12 2010)* <font color="red">_for download see note above_</font>
+
+*1.5.3.5 (in work)*
+
+* import/export with CSV files
+* log utility for package require errors
+* MacOS 10.4 won't be any longer supported
+
+*1.5.3.4 (released Sun Dec 12 2010)*
 
 * Added menuitem _Open URL_
 * Option to automatically copy username to clipboard upon open of a URL
@@ -49,13 +53,13 @@ h2. Versions
 * MacOSX versions are now built with tclkit-8.5.9-universal
 * spell-checked and updated help text
 
-h4. 1.5.3.3 (released Tue Sep 7 2010)
+*1.5.3.3 (released Tue Sep 7 2010)*
 
 * minor bugfixes
 * added new documentation system: Hypertext Help System by Keith Vetter
 * password key stretching was optimized with compiled sha256 libraries for win32, linux 32/64bit, i686-apple-darwin10 (16 to 40 times faster opening) _using critcl_
 
-h4. 1.5.3.2
+*1.5.3.2*
 
 * added ViewLogin menuitem to enable easy synchronization when merging two databases
 * workaround for mac command shortcut crash
@@ -66,7 +70,7 @@ h4. 1.5.3.2
 * testing existence of  files in OpenDialog combobox
 * fixing treeview font resizing issue
 
-h4. 1.5.3
+*1.5.3*
 
 * MacOSX version uses Tk Cocoa styled application menu
 * the encryption algorithms are 64bit proof
@@ -76,6 +80,5 @@ h4. 1.5.3
 *Plans for the future*
 
 * Drag and drop
-* Import and export with csv files
 * Using the OO facilities of Tcl/Tk 8.6
 * Adding tcltest package
