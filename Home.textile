@@ -41,6 +41,7 @@ h2. Versions
 
 * Minor bugfixes
 * Added database import with CSV files
+* Added tcltest module for CSV-import
 * Added url field for CSV export
 * Added log utility for package require errors
 
@@ -82,4 +83,3 @@ h2. Versions
 
 * Drag and drop
 * Using the OO facilities of Tcl/Tk 8.6
-* Adding tcltest package
