@@ -39,9 +39,10 @@ h2. Versions
 
 *1.5.3.5 (in work)*
 
-* import/export with CSV files
-* log utility for package require errors
-* MacOS 10.4 won't be any longer supported
+* Minor bugfixes
+* Added database import with CSV files
+* Added url field for CSV export
+* Added log utility for package require errors
 
 *1.5.3.4 (released Sun Dec 12 2010)*
 
