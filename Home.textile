@@ -85,3 +85,4 @@ h2. Versions
 
 * Drag and drop
 * Using the OO facilities of Tcl/Tk 8.6
+* Creating an actualized gorilla.deb package
