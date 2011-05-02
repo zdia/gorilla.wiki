@@ -39,6 +39,7 @@ h2. Versions
 
 *1.5.3.5 (in work)*
 
+* added combobox selection in EditDialog's group field for quick moving of entries
 * Added uuid marking of new entries as default
 * Added empty title handling
 * Minor bugfixes
