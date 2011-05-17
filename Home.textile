@@ -91,3 +91,4 @@ h2. Versions
 * Merge conflict resolution - currently being tested in branch "conflict-dialog"
 * Using the OO facilities of Tcl/Tk 8.6
 * Creating an actualized gorilla.deb package - preliminary .deb build script in utilities/ directory of branch "pre-release"
+* Use GNU gettext package for internationalization
