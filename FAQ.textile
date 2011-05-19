@@ -29,26 +29,20 @@ Yes, since version 1.5.3.2. Try the checkbutton "Show gorilla icon" in the Prefe
 
 h3. How to localize Password Gorilla?
 
-Since version 1.5.3.5 Password Gorilla is using the _GNU gettext_ utility. If you would like to contribute just download the files *menuitems.pot* and *source.pot* from _sources/msgs_ folder and edit them with your favorite editor or a specialized editor like _Poedit_.
+Since version 1.5.3.5 Password Gorilla is using the _GNU gettext_ utility. If you would like to contribute in adding a new catalog file (at the moment there are catalog files for German, Italian and Russian language), just download the file *gorilla.pot* from the _sources/msgs_ folder and edit it with your favorite editor or a specialized editor like _Poedit_.
 
-The *menuitems.pot* will have entries like these:
+The *gorilla.pot* file will have entries like these:
 
 bc. menuid "File"
 menustr ""
 
-If you want to create a German catalog file you would write then:
+If you want e.g. to create a German catalog file you would write then:
 
 bc. menuid "File"
 menustr "Datenbank"
 
-and save it as *menuitems_de.po*.
+and save it as *de.po*.
 
-The translation for the file *source.pot* will be saved as *source_de.po*
-
-That's all, from the technical point. You can send us the files or you can concatenate the two catalog files with
-
-bc. msgcat -o de.po source.po menuitems_de.po
-
-and send us the concatenated message file.
+That's all, from the technical point. You send us the catalog file and we add it to the distribution.
 
 <hr>
