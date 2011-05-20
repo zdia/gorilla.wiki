@@ -46,3 +46,11 @@ and save it as *de.po*.
 That's all, from the technical point. You send us the catalog file and we add it to the distribution.
 
 <hr>
+
+h3. What about Password Gorilla and the smartphones?
+
+Well, in regard to Apple's smartphone family there are special licence problems. Apple doesn't allow interpreters to perform scripts on their hardware in order to avoid security problems. Whereas on the Android family there wouldn't be licence issues.
+
+In addition Google offers a well documented SDK for developing applications with an Android emulator. So there is a plan to port Password Gorilla to the Android system. Unfortunately there is no Tk for Android so the first steps in porting Gorilla to Android will be to develop a command line version for Password Gorilla.
+
+If you would like to know about the progress in this project, please, look at the Wiki pages.
