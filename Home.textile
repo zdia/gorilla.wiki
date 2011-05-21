@@ -50,6 +50,7 @@ h2. Versions
 * Added tcltest module for CSV-import
 * Added url field for CSV export
 * Added log utility for package require errors
+* Drag and drop
 
 *1.5.3.4 (released Sun Dec 12 2010)*
 
@@ -87,7 +88,6 @@ h2. Versions
 
 *Plans for the future*
 
-* Drag and drop - currently being tested in branch "dnd"
 * Merge conflict resolution - currently being tested in branch "conflict-dialog"
 * Using the OO facilities of Tcl/Tk 8.6
 * Creating an actualized gorilla.deb package - preliminary .deb build script in utilities/ directory of branch "pre-release"
