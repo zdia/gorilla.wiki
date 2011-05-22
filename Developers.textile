@@ -20,7 +20,12 @@ bc. msgcat -o gorilla.pot menuitems.pot source.pot
 
 h4. Creating and updating locale catalogue files
 
-A new _lang_.po file will be just a copy of _gorilla.pot_
+A new _lang_.po file will be by principle just a copy of _gorilla.pot_
+Just make a initial call to create a header:
+
+bc. msginit -l <lang> -o <lang>.po -i gorilla.pot
+
+To avoid issues the header should contain _charset=UTF-8_
 
 The existing message file has to be prepared thus:
 
