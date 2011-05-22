@@ -1,0 +1,39 @@
+h3. Gettext
+
+in work ...
+
+a)
+A potential new translator would download the catalog template file
+gorilla.pot, edit and save it to <lang>.po
+
+create this template before a new release. It is
+the base for the translation of Gorilla messages to a new language.
+
+The gorilla.pot is constructed by two templates which are concatenated
+by msgcat:
+
+The source.pot will be created every release automatically by xgettext
+and menuitems.pot will be (randomly) updated manually.
+
+b)
+For existing language files we would offer to the translator a new <lang>.po
+
+The existing message file has to be prepared thus:
+
+A "msgmerge --update <lang>.po --backup=simple gorilla.pot" action will
+add the new untranslated messages to <lang>.po and mark the deprecated
+and fuzzy ones.
+
+Subsequently an editor for .po files will help to delete the deprecated
+ones or the entries are deleted manually (or by a script, we have a backup!)
+
+They are marked like this:
+
+#~ msgid "Exit"
+#~ msgstr "Beenden"
+
+Then the <lang>.po file is ready to be sent to the translators.
+
+c)
+convert the .po files to .msg Tcl files by help of msgfmt and a
+utility for creating a multiple entries mcmset directive.
