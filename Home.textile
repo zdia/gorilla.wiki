@@ -22,7 +22,11 @@ Executable Starkits for Linux, Mac OS X and Windows are "available":http://githu
 
 *Source Code*: "Here":http://github.com/zdia/gorilla/tree/master you can check if the sources of the program are clean. Don't worry, there is no 10 Mb of C source code but about 300 KB of Tcl/Tk Script Code.
 
-Interested in Tcl/Tk? Look at this "site":http://www.tcl.tk/software/tcltk/
+For *Debian packages* (version 1.5.3.4) see here: "http://packages.debian.org/sid/password-gorilla":http://packages.debian.org/sid/password-gorilla
+
+For a *FreeBSD* port (version 1.5.3.1) look at the "FreeBSD's ports site":http://cvsweb.freebsd.org/ports/security/gorilla/gorilla.tar.gz?tarball=1
+
+Interested in *Tcl/Tk*? Look at this "site":http://www.tcl.tk/software/tcltk/
 
 You can find a tarball, alternatively a zipball, of the source code with the actual release at "http://github.com/zdia/gorilla/downloads":http://github.com/zdia/gorilla/downloads
 
@@ -39,10 +43,11 @@ h2. Versions
 
 *1.5.3.5 (in work)*
 
-* updated BSD port
-* Inclusion of Italian language translation by Marco Ciampa
-* replaced right click "Move" menu item with "Move to:" item and cascading groups submenu
-* added combobox selection in EditDialog's group field for quick moving of entries
+* Using GNU gettext package for i18n management
+* Updated Russian translation by Evgenii Terechkov
+* Added Italian language translation by Marco Ciampa
+* Replaced right click "Move" menu item with "Move to:" item and cascading groups submenu
+* Added combobox selection in EditDialog's group field for quick moving of entries
 * Added uuid marking of new entries as default
 * Added empty title handling
 * Minor bugfixes
@@ -91,5 +96,4 @@ h2. Versions
 * Merge conflict resolution - currently being tested in branch "conflict-dialog"
 * Using the OO facilities of Tcl/Tk 8.6
 * Creating an actualized gorilla.deb package - preliminary .deb build script in utilities/ directory of branch "pre-release"
-* Use GNU gettext package for internationalization
 * flexible backup path with integrated backup utility
