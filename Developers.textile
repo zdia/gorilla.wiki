@@ -1,8 +1,8 @@
-h3. Gettext
+Here you will find some hints if you would like to participate in developing Password Gorilla
 
-in work ...
+h2. Gettext
 
-h4. Create gorilla.pot
+h3. Create gorilla.pot
 
 A potential new translator needs as base for his translation the catalog template file _gorilla.pot_ which he will edit and save to his _locale_.po
 
@@ -18,7 +18,7 @@ Finally concatenate the two files typing:
 
 bc. msgcat -o gorilla.pot menuitems.pot source.pot 
 
-h4. Creating and updating locale catalogue files
+h3. Creating and updating locale catalogue files
 
 A new _lang_.po file will be by principle just a copy of _gorilla.pot_
 Just make a initial call to create a header:
@@ -41,8 +41,30 @@ They deprecated ones are marked like this:
 #~ msgid "Exit"
 #~ msgstr "Beenden"
 
-h4. Creating Tcl .msg files
+h3. Creating Tcl .msg files
 
 bc. msgfmt --tcl -lde -d <path-to-msgs-dir> <lang>.po
 
 That's all
+
+
+h2. Custom Icons For Win32 Starpacks
+
+See details in "Tcl/Tk Wiki #10922":http://wiki.tcl.tk/10922
+
+*Note:*
+bq. (HaO) Since TCL 8.5.8, the window icon for the starpacks on Pat Thoyts page [7] changed to tclsh.ico (the feather from the tcl core distribution). This file includes a 64x64 bit resolution icon and thus, the upper JCW-Method 1 does not work any more. 
+
+The *new* method works like this:
+
+# create a starpack: tclkit sdx.kit wrap gorilla.exe -runtime tclkit-8.5.9-win32.upx.exe
+# cp gorilla.exe gorilla[_version_].exe
+# upx -d gorilla[_version_].exe
+# start the Windows program _Resource Hacker_ (http://delphi.icm.edu.pl/ftp/tools/ResHack.zip) with GUI (in a VirtualBox window), drag gorilla[_version_].exe into it
+# Search "Icon groups -> Tk -> 1033, rightclick the group and choose "Replace Resource ..."
+# click "Open file with new icon ..." and choose as source _sources/pics/gorilla.ico_ in Gorilla's installation directory
+# edit "Version Info"
+# save the edited exe file
+# upx --best --compress-resources=0 gorilla[_version_].exe
+
+
