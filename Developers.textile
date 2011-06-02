@@ -18,7 +18,7 @@ Finally concatenate the two files typing:
 
 bc. msgcat -o gorilla.pot menuitems.pot source.pot 
 
-h3. Creating and updating locale catalogue files for Password Gorilla
+h2. Creating and updating locale catalogue files for Password Gorilla
 
 A new _lang_.po file will be by principle just a copy of _gorilla.pot_
 Just make a initial call to create a header:
