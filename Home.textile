@@ -41,7 +41,7 @@ The standalone versions in the Download directory don't need any installation. T
 
 h2. Versions
 
-*1.5.3.5 (in work)*
+*1.5.3.5 (released Thu Jun 2 2011)*
 
 * Using GNU gettext package for i18n management
 * Updated Russian translation by Evgenii Terechkov
