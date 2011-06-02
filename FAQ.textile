@@ -45,6 +45,8 @@ and save it as *de.po*.
 
 That's all, from the technical point. You send us the catalog file and we add it to the distribution.
 
+If you would like to translate the help manual look for the file *utilities/help2po/help.pot*. This is the basic template file which you can save as your _lang_.po message file.
+
 <hr>
 
 h3. What about Password Gorilla and the smartphones?
