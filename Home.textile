@@ -24,7 +24,7 @@ Executable Starkits for Linux, Mac OS X and Windows are "available":http://githu
 
 For *Debian packages* (version 1.5.3.4) see here: "http://packages.debian.org/sid/password-gorilla":http://packages.debian.org/sid/password-gorilla
 
-For a *FreeBSD* port (version 1.5.3.1) look at the "FreeBSD's ports site":http://cvsweb.freebsd.org/ports/security/gorilla/gorilla.tar.gz?tarball=1
+For a *FreeBSD* port (version 1.5.3.4) look at the "FreeBSD's ports site":http://cvsweb.freebsd.org/ports/security/gorilla
 
 Interested in *Tcl/Tk*? Look at this "site":http://www.tcl.tk/software/tcltk/
 
