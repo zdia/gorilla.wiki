@@ -41,6 +41,13 @@ The standalone versions in the Download directory don't need any installation. T
 
 h2. Versions
 
+*1.5.3.6 (in work)*
+
+* Help manual manageable with gettext package
+* Added Italian help manual
+* added more flexible database backup management (timestamp, private backup folder, save before lock)
+* DND with multiple items
+
 *1.5.3.5 (released Thu Jun 2 2011)*
 
 * Using GNU gettext package for i18n management
