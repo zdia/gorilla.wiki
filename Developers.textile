@@ -34,7 +34,7 @@ bc. msgmerge --update <lang>.po --backup=simple gorilla.pot"
 This will add the new untranslated messages to <lang>.po and mark the deprecated
 and fuzzy ones.
 
-Subsequently the updated catalogue file can be edited with an specialized editor like _Poedet_ or with any text editor.
+Subsequently the updated catalogue file can be edited with an specialized editor like _Poedit_ or with any text editor.
 
 They deprecated ones are marked like this:
 
@@ -44,9 +44,13 @@ They deprecated ones are marked like this:
 h3. Creating Tcl .msg files
 
 bc. msgfmt --tcl -lde -d <path-to-msgs-dir> <lang>.po
+mcset2mcmset.tcl <list of .msg files>
 
-That's all
+Since version 1.5.3.6 a new short description management for msgcat entries has been added. Each msgcat entry will have the following format:
 
+bc. [mc CATEGORY-SubCategory-identifier-?string?-...]
+
+The master file _en.po_ will translate the short description to the final message text. Translators will take it as a base for their translation.
 
 h2. Custom Icons For Win32 Starpacks
 
