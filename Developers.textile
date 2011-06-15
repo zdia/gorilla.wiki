@@ -48,7 +48,7 @@ bc. msgfmt --tcl -lde -d <path-to-msgs-dir> <lang>.po
 That's all
 
 
-h3. Custom Icons For Win32 Starpacks
+h2. Custom Icons For Win32 Starpacks
 
 See details in "Tcl/Tk Wiki #10922":http://wiki.tcl.tk/10922
 
