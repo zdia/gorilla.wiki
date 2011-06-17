@@ -10,7 +10,8 @@ The template file _gorilla.pot_ is constructed by two templates which are concat
 
 The file _source.pot_ is created by typing:
 
-bc. xgettext -kmc -o source.pot -L Tcl <Path-To-Gorilla>/sources/gorilla.tcl
+bc. cd <Path-To-Gorilla>/sources
+xgettext -kmc -o source.pot -L Tcl gorilla.tcl viewhelp.tcl
 
 For adding or modifying menuitems edit _menuitems.pot_ manually.
 
