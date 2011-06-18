@@ -46,7 +46,7 @@ h2. Versions
 * Help manual manageable with gettext package
 * Added Italian help manual
 * Added more flexible database backup management (timestamp, private backup folder, save before lock)
-* DND with multiple items
+* DND now with multiple logins
 * Increased quality of random seed (use of /dev/urandom in Linux or repeated use of sha256 for Windows)
 
 *1.5.3.5 (released Thu Jun 2 2011)*
