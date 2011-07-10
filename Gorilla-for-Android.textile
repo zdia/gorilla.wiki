@@ -10,3 +10,38 @@ The following steps are planned:
 * building a GUI with Android widgets
 
 h2. Installing the developing environment
+
+h3. The Android SDK
+
+Download the SDK from http://dl.google.com/android/android-sdk_r12-linux_x86.tgz and follow the installation guide: http://developer.android.com/sdk/installing.html
+
+h3. The emulator
+
+The emulator (http://developer.android.com/guide/developing/tools/emulator.html) is called by
+
+bc. emulator -avd <name-of-virtual-device>
+
+to be found in .android/avd
+
+Pressing F2 (the menu key) will unlock the system
+
+h3. Access the virtual SDcard
+
+The SDcard is to be found here: ~/.android/avd/test.avd/sdcard.img
+
+it can be mounted via mount -loop or via adb push
+
+h3. Install Hecl
+
+For information see: http://www.hecl.org/
+Download http://www.hecl.org/downloads/hecl-20100628.tgz and push it onto the SDcard device
+
+h3. Interactive access to Hecl commands
+
+Start the Hecl-Server with the main menu and follow this guide:
+
+bq. Running Hecl server on port ${port}.
+You can telnet to this port to interact with Hecl after running this command: adb forward tcp:7405
+Since the interpreter that you are accessing is a sub-interpreter, to run commands in the main interpreter, which has access to the Android GUI thread, you have to pass them with the
+maineval command, like this: maineval { ... code ... }
+
