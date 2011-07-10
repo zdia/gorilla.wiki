@@ -4,6 +4,9 @@ Thanks to David Welton there is a way to port Tcl programs to the Android(TM) pl
 
 The following steps are planned:
 
-* implementing the Twofish algorithm
-* transfering Gorilla as a commandline application
+* implementing the Twofish and sha256 algorithm in pure Tcl and as a C extension
+* database access replacing Itcl calls by Hecl objects
+* coding a command-line interface
 * building a GUI with Android widgets
+
+h2. Building the developing environment
