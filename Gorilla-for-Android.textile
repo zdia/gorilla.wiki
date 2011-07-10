@@ -9,4 +9,4 @@ The following steps are planned:
 * coding a command-line interface
 * building a GUI with Android widgets
 
-h2. Building the developing environment
+h2. Installing the developing environment
