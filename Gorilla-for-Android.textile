@@ -40,7 +40,15 @@ Change to this directory and type:
 
 bc. ant android-install (or android-reinstall)
 
-to build Hecl. If the emulator is running then Hecl will we automatically sent to it.
+to build Hecl. If the emulator is running then Hecl will should be automatically installed. But I got a permission error. So install the file manually:
+
+bc. $ adb install Hecl-debug.apk 
+
+For having a look into the Android machine use:
+
+bc. adb shell
+
+You will find org.hecl.android-1.apk in the folder /data/app
 
 h3. Editing the main Hecl script
 
