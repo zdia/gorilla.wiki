@@ -34,10 +34,33 @@ it can be mounted via mount -loop or via adb push
 h3. Install Hecl
 
 For information see: http://www.hecl.org/
-Download http://www.hecl.org/downloads/hecl-20100628.tgz and push it onto the SDcard device
+Download http://www.hecl.org/downloads/hecl-20100628.tgz and decompress it, e.g. ~/hecl
 
-h3. Interactive access to Hecl commands
+Change to this directory and type:
 
+bc. ant android-install (or android-reinstall)
+
+to build Hecl. If the emulator is running then Hecl will we automatically sent to it.
+
+h3. Editing the main Hecl script
+
+The package that gets sent to the emulator resides in
+android/bin/Hecl.apk, and is basically a .zip file.  This means that
+it's possible to modify the Hecl script contained therein and
+repackage the .apk without recompiling anything:
+
+# Go to the android directory.
+cd android/
+# Replace the script.hcl file in Hecl.apk with our modifications.
+zip -r bin/Hecl.apk res/raw/script.hcl
+# Send it to the emulator.
+/opt/android_sdk_linux_m3-rc22a/tools/adb install bin/Hecl.apk
+
+With the Hecl script executed being res/raw/script.hcl.
+
+h3. Interactive access to a running Hecl server on Android
+
+To test script
 Start the Hecl-Server with the main menu and follow this guide:
 
 bq. Running Hecl server on port ${port}.
