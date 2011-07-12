@@ -1,6 +1,6 @@
 in work ...
 
-Thanks to David Welton there is a way to port Tcl programs to the Android(TM) platform with *Hecl*. For further details to this script language for the Android platform see: "http://www.hecl.org/":http://www.hecl.org/
+Thanks to David Welton there is a way to port Tcl programs to the Android(TM) platform with *Hecl*. For further details to this script language for the Android platform see the site: "http://www.hecl.org/":http://www.hecl.org/
 
 The following steps are planned:
 
