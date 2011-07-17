@@ -44,7 +44,7 @@ They deprecated ones are marked like this:
 
 h3. Creating Tcl .msg files
 
-bc. msgfmt --tcl -lde -d <path-to-msgs-dir> <lang>.po
+bc. msgfmt --tcl -l<lang> -d <path-to-msgs-dir> <lang>.po
 mcset2mcmset.tcl <list of .msg files>
 
 Since version 1.5.3.6 a new short description management for msgcat entries has been added. Each msgcat entry will have the following format:
