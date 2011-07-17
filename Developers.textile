@@ -47,6 +47,8 @@ h3. Creating Tcl .msg files
 bc. msgfmt --tcl -l<lang> -d <path-to-msgs-dir> <lang>.po
 mcset2mcmset.tcl <list of .msg files>
 
+h3. V 1.5.3.6 short description format
+
 Since version 1.5.3.6 a new short description management for msgcat entries has been added. Each msgcat entry will have the following format:
 
 bc. [mc CATEGORY-SubCategory-identifier-?string?-...]
