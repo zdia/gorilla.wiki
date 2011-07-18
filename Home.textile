@@ -48,6 +48,8 @@ h2. Versions
 * Added more flexible database backup management (timestamp, private backup folder, save before lock)
 * DND now with multiple logins
 * Increased quality of random seed (use of /dev/urandom in Linux or repeated use of sha256 for Windows)
+* Remove upper limit on Password Safe V3 file format key stretching iterations.
+* Interface to report key stretch time and to calculate an estimated number of key stretch iterations based upon a length of time factor.
 
 *1.5.3.5 (released Thu Jun 2 2011)*
 
