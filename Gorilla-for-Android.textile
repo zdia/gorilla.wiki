@@ -76,3 +76,28 @@ You can telnet to this port to interact with Hecl after running this command: ad
 Since the interpreter that you are accessing is a sub-interpreter, to run commands in the main interpreter, which has access to the Android GUI thread, you have to pass them with the
 maineval command, like this: maineval { ... code ... }
 
+h3. Working with Hecl's commandline interpreter
+
+bc. ant packageCommandline
+java -jar jars/j2se/Hecl.jar
+
+_System.out.println("message";_ will be sent to the console.
+
+h3. Adding a new Hecl command
+
+see http://www.hecl.org/docs/creating_new_hecl_commands.html
+
+in the main method of _Hecl/commandline/Hecl.java_ a method
+_extend(interp)_ is called where the new command can be added:
+
+We add our new command "hello":
+
+bc. public static void extend(Interp ip) throws HeclException {
+        ip.addCommand("hello", new HelloCmd());
+    }
+
+The result is:
+
+bc. hecl> hello
+Hello world - this is a new Hecl command
+
