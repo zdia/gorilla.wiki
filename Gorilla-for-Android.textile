@@ -150,3 +150,10 @@ p. According to http://www.schneier.com/code/vectors.txt the result should be:
 
 bc. cipher text: 4EF997456198DD78
 
+Let's make a _Twofish_ test in ECB mode (see: Twofish ECB test vectors, from http://www.schneier.com/code/ecb_ival.txt
+
+bc. input text : 00000000000000000000000000000000
+cipher text: 9f589f5cf6122c32b6bfec2f2ae8c35a bytes: 16
+plain text : 00000000000000000000000000000000 bytes: 16
+
+Equals to Bruce Schneier's test result: 9F589F5CF6122C32B6BFEC2F2AE8C35A
