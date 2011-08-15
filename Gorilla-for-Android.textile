@@ -133,7 +133,7 @@ Preliminary steps:
 * Add provider BouncyCastle
 * Add Unrestricted Policy Files http://download.oracle.com/otn-pub/java/jce_policy/6/jce_policy-6.zip
 
-We start a little test call in Java for the 8-bit _Blowfish_ cipher with input 00000000 and key 0x00000000:
+We start a little test call in Java for the 8-byte _Blowfish_ cipher in ECB mode with input 0x0000000000000000 and key 0x0000000000000000:
 
 bc. Cipher        cipher = Cipher.getInstance("Blowfish/ECB/NoPadding", "BC");
 
