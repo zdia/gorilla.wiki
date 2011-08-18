@@ -157,3 +157,32 @@ cipher text: 9f589f5cf6122c32b6bfec2f2ae8c35a bytes: 16
 plain text : 00000000000000000000000000000000 bytes: 16
 
 Equals to Bruce Schneier's test result: 9F589F5CF6122C32B6BFEC2F2AE8C35A
+
+h3. File access
+
+So we can prepare for reading a pwsafe3 database. How to get access to a file working with _java -jar Hecl.jar_?:
+
+Writing:
+
+bc. hecl> set fh [open test.txt w]
+org.hecl.files.HeclChannel@15a3d6b
+hecl> $fh write "noch eine zeile"
+15
+hecl> $fh flush
+hecl> exit
+dia[j2se]$ cat test.txt 
+noch eine zeile
+
+Reading:
+
+bc. hecl> set fh [open test.txt r]
+org.hecl.files.HeclChannel@1d520c4
+hecl> set text [$fh read 4]
+noch
+hecl> $fh close 
+hecl> puts $text
+noch
+
+Summary of methods for the stream object: 
+
+bq. $filehandler close, read ?byte(s)?, readln, write _string_, writeln, flush
