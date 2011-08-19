@@ -50,6 +50,7 @@ h2. Versions
 * Increased quality of random seed (use of /dev/urandom in Linux or repeated use of sha256 for Windows)
 * Remove upper limit on Password Safe V3 file format key stretching iterations.
 * Interface to report key stretch time and to calculate an estimated number of key stretch iterations based upon a length of time factor.
+* Merge conflict resolution - merged in commit f3ff914351f4ccb747b4
 
 *1.5.3.5 (released Thu Jun 2 2011)*
 
@@ -103,6 +104,5 @@ h2. Versions
 
 *Plans for the future*
 
-* Merge conflict resolution - currently being tested in branch "conflict-dialog"
 * Using the OO facilities of Tcl/Tk 8.6
 * Creating an actualized gorilla.deb package - preliminary .deb build script in utilities/ directory of branch "pre-release"
