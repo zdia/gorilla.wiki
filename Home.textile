@@ -26,6 +26,8 @@ For *Debian packages* (version 1.5.3.4) see here: "http://packages.debian.org/si
 
 For a *FreeBSD* port (version 1.5.3.4) look at the "FreeBSD's ports site":http://cvsweb.freebsd.org/ports/security/gorilla
 
+For a *Ubuntu* package (version 1.5.3.4-1) see here: "http://packages.ubuntu.com/oneiric/password-gorilla":http://packages.ubuntu.com/oneiric/password-gorilla
+
 Interested in *Tcl/Tk*? Look at this "site":http://www.tcl.tk/software/tcltk/
 
 You can find a tarball, alternatively a zipball, of the source code with the actual release at "http://github.com/zdia/gorilla/downloads":http://github.com/zdia/gorilla/downloads
