@@ -29,7 +29,7 @@ Yes, since version 1.5.3.2. Try the checkbutton "Show gorilla icon" in the Prefe
 
 h3. How to localize Password Gorilla?
 
-Since version 1.5.3.5 Password Gorilla is using the _GNU gettext_ utility. If you would like to contribute in adding a new catalog file (at the moment there are catalog files for German, Italian and Russian language), just download the file *gorilla.pot* from the _sources/msgs_ folder and edit it with your favorite editor or a specialized editor like _Poedit_.
+Since version 1.5.3.5 Password Gorilla is using the _GNU gettext_ utility. If you would like to contribute in adding a new catalog file (at the moment there are catalog files for German, Italian and Russian language), just download the file *gorilla.pot* from the _https://github.com/zdia/gorilla/tree/master/utilities/gettext_ folder and edit it with your favorite editor or a specialized editor like _Poedit_.
 
 The *gorilla.pot* file will have entries like these:
 
