@@ -54,6 +54,7 @@ h2. Versions
 * Interface to report key stretch time and to calculate an estimated number of key stretch iterations based upon a length of time factor.
 * Merge conflict resolution - merged in commit f3ff914351f4ccb747b4
 * New French translation by Benoit Mercier - presently in commit 346d629105bcae89849b1f44883270f191c129e8
+* New Spanish translation by Juan Roldan Ruiz - presently in commit 01b67363c4fd7476c1d4efe468a8b84d265ac363
 
 *1.5.3.5 (released Thu Jun 2 2011)*
 
