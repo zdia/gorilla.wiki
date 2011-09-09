@@ -186,3 +186,18 @@ noch
 Summary of methods for the stream object: 
 
 bq. $filehandler close, read ?byte(s)?, readln, write _string_, writeln, flush
+
+h3. Add new provider
+
+BouncyCastle provides a Twofish engine
+...
+
+h3. Status
+
+pwsafe3 files can be read by help of new commands:
+
+* sha256 _message_
+* sha256hmac _message key_
+* twofish::encrypt _-ebc message key_
+* twofish::encrypt _-cbc message key initialization-vector_
+
