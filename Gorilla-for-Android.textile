@@ -34,9 +34,9 @@ it can be mounted via mount -loop or via adb push
 h3. Install Hecl
 
 For information see: http://www.hecl.org/
-Download http://www.hecl.org/downloads/hecl-20100628.tgz and decompress it, e.g. ~/hecl
+Download http://www.hecl.org/downloads/hecl-20100628.tgz and decompress it in a folder of your working directory, e.g. ~/hecl
 
-Change to this directory and type:
+Change to the Hecl folder and type:
 
 bc. ant android-install (or android-reinstall)
 
@@ -192,7 +192,7 @@ h3. Add new provider
 BouncyCastle provides a Twofish engine
 ...
 
-h3. Status
+h3. PWGorilla status
 
 pwsafe3 files can be read by help of new commands:
 
@@ -205,9 +205,25 @@ pwsafe3 files can be read by help of new commands:
 
 h3. Testing with the Android emulator
 
-in work ...
+create api-8 avd 
+ant android-reinstall
+adb install Hecl...
+start Hecl server
+$ adb forward tcp:7405 tcp:7405
+$ telnet localhost 7405
+Trying 127.0.0.1...
+Connected to localhost (127.0.0.1).
+Escape character is '^]'.
 
-h3. JTcl
+bc. > file.size /sdcard/jtcl.jar
+5431436
+> set fh [open /sdcard/jtcl.jar r]
+org.hecl.files.HeclChannel@45051920
+> $fh read 4
+PK
+> $fh readhex 4
+0a000000
+> $fh close
 
-Fork of Jacl
-...
+Package _files_ and own commands are successfully compiled
+
