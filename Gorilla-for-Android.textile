@@ -201,6 +201,12 @@ pwsafe3 files can be read by help of new commands:
 * twofish::encrypt _-ebc message key_
 * twofish::encrypt _-cbc message key initialization-vector_
 
+*db::getFieldValue* _recordnumber fieldnumber_ works
+
+h3. Testing with the Android emulator
+
+in work ...
+
 h3. JTcl
 
 Fork of Jacl
