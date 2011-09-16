@@ -76,6 +76,8 @@ You can telnet to this port to interact with Hecl after running this command: ad
 Since the interpreter that you are accessing is a sub-interpreter, to run commands in the main interpreter, which has access to the Android GUI thread, you have to pass them with the
 maineval command, like this: maineval { ... code ... }
 
+To stop the telnet connection type: adb kill-server
+
 h3. Working with Hecl's commandline interpreter
 
 bc. ant packageCommandline
