@@ -229,3 +229,40 @@ PK
 
 Package _files_ and own commands are successfully compiled
 
+A first test fails. _adb logcat_ shows in regard to BouncyCastle classes the following error type:
+
+bc. ...
+I/dalvikvm(  668): DexOpt: not resolving ambiguous class 'Lorg/bouncycastle/asn1/pkcs/PKCSObjectIdentifiers;'
+D/dalvikvm(  668): DexOpt: not verifying 'Lorg/bouncycastle/jce/provider/JCESecretKeyFactory$PBEWithMD5And128BitAESCBCOpenSSL;': multiple definitions
+D/dalvikvm(  668): DexOpt: not rverifying 'Lorg/bouncycastle/jce/provider/JCESecretKeyFactory$PBEWithMD5And192BitAESCBCOpenSSL;': multiple definitions
+
+Hints in different forums pointed to the fact that Android already has included a crippled BouncyCastle package which can't be replaced by an updated and full BouncyCastle package, and so there would be always ambigousity for the Dalvik interpreter.
+
+A solution in renaming the BouncyCastle package can be found here:
+
+bq.. Spongy Castle aims to be a full replacement for the crippled versions of the Bouncy Castle cryptographic libraries which ship with Android. You can read more about the project here:
+
+https://github.com/rtyley/spongycastle#readme
+
+p. The downloaded _scprov-jdk15-1.46.99.3-UNOFFICIAL-ROBERTO-RELEASE.jar_ has to be put into the folder <android-sdk-path>/platform-tools/lib where ant will find and compile it into the dex.classes file.
+
+If we add some preprocessor commands to _GorillaCmds.java_ then we will have the *SpongyCastle package* ready for the Android compile run.
+
+bc. //#if android
+	import org.spongycastle.jce.provider.BouncyCastleProvider;
+//#else
+	import org.bouncycastle.jce.provider.BouncyCastleProvider;
+//#endif
+
+Finally we get the desired result like before with the Hecl commandline interpreter from the Hecl server, too:
+
+bc. > source /sdcard/gorilla.hcl
+...
+hmac	146b1e408d6bf297422f28d65cf0a4fa3deceec3a774da9e1c653719c7f222c4
+myhmac	146b1e408d6bf297422f28d65cf0a4fa3deceec3a774da9e1c653719c7f222c4
+=== Step 4: Hmac authentification of all data fields proved
++++ File is read successfully
+
+This was a proof of concept for granting access to a pwsafe database on Android. A Android Gui has to follow.
+
+New page: Creating a PWGorilla GUI for Android with Hecl
