@@ -1,0 +1,28 @@
+h3. 1. Displaying text in widget _textview_
+
+bc.. set context [activity]  ;# an activity is a Android screen
+set layout [linearlayout -new $context]
+$layout setorientation VERTICAL ;# Note: view can be changed by click
+set layoutparams [linearlayoutparams -new {FILL_PARENT WRAP_CONTENT}]
+
+set tv [textview -new $context -text {Here is Password Gorilla for Android
+
+First tests with text formatting
+
+The text is set to green color and to italic style} -layoutparams $layoutparams ]
+
+$tv setTypeface SERIF 2
+$tv append "\n\tappend a line with a tab"
+# $tv settext "" ;# clear screen
+# for color definitions see:
+# http://developer.android.com/reference/android/graphics/Color.html
+$tv settextcolor -16711936
+
+$layout addview $tv
+[activity] setcontentview $layout
+
+p. Here is a screenshot:
+
+!http://zdia.de/images/screenshots/hecl/FirstTextview.png!
+
+h3. 1. Adding Html formatting facility
