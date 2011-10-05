@@ -1,4 +1,30 @@
-h3. 1. Displaying text in widget _textview_
+h3. Testing management
+
+* If the Hecl script _script.hcl_ contains just the line:
+
+bc. source /sdcard/myscript.hcl
+
+then you can push your changes to _myscript.hcl_ with
+
+bc. adb push myscript.hcl /sdcard/myscript.hcl
+
+and restart the app on the emulator.
+
+* Install the application on sdcard
+
+Change the header in _AndroidManifest.xml_ to:
+
+bc. <manifest xmlns:android="http://schemas.android.com/apk/res/android"
+  package="org.hecl.android"
+  android:versionCode="2"
+  android:versionName="1.0.1"
+  android:installLocation="auto"> 
+
+* Script changes are not accepted by repeated restart of the app 
+
+Try to click "Force Stop" in Settings -> Applications
+
+h3. Displaying text in widget _textview_
 
 bc.. set context [activity]  ;# an activity is a Android screen
 set layout [linearlayout -new $context]
