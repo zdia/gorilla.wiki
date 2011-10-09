@@ -51,4 +51,6 @@ p. Here is a screenshot:
 
 !http://zdia.de/images/screenshots/hecl/FirstTextview.png!
 
-h3. 1. Adding Html formatting facility
+h3. Screenshot according to commit: _First GUI attempt: listview + menu_ (5d8e9ba690)
+
+!http://zdia.de/images/screenshots/Android/menu1.png!
