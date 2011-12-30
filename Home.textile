@@ -65,6 +65,7 @@ h2. Versions
 * New French translation by Benoit Mercier - presently in commit 346d629105bcae89849b1f44883270f191c129e8
 * New Spanish translation by Juan Roldan Ruiz - presently in commit 01b67363c4fd7476c1d4efe468a8b84d265ac363
 * Graphical progress bar for opening/saving/merging databases - merged in commit fab86283469f40ea46f54d731ec7d743a4588f10
+* Reorganisation of sha256c C extensions for 32bit and 64bit systems with critcl2
 
 *1.5.3.5 (released Thu Jun 2 2011)*
 
