@@ -52,7 +52,11 @@ The standalone versions in the Download directory don't need any installation. T
 
 h2. Versions
 
-*1.5.3.6 (in work)*
+*1.5.3.7 (in work)*
+
+* modify gorilla.ico to suit higher graphic resolutions
+
+*1.5.3.6 (released Tue Jan 10 2012)*
 
 * Help manual manageable with gettext package
 * Added Italian help manual
@@ -121,3 +125,4 @@ h2. Versions
 
 * Using the OO facilities of Tcl/Tk 8.6
 * Creating an actualized gorilla.deb package - preliminary .deb build script in utilities/ directory of branch "pre-release"
+* Port to Android
