@@ -57,21 +57,16 @@ The master file _en.po_ will translate the short description to the final messag
 
 h2. Custom Icons For Win32 Starpacks
 
-See details in "Tcl/Tk Wiki #10922":http://wiki.tcl.tk/10922
+See also "Tcl/Tk Wiki #10922":http://wiki.tcl.tk/10922
 
-*Note:*
-bq. (HaO) Since TCL 8.5.8, the window icon for the starpacks on Pat Thoyts page [7] changed to tclsh.ico (the feather from the tcl core distribution). This file includes a 64x64 bit resolution icon and thus, the upper JCW-Method 1 does not work any more. 
+To change the program icons inside a Windows *.exe file you have to work inside the Windows environment with Angus Johnson's utility _Resource Hacker_ ("http://www.angusj.com/resourcehacker":http://www.angusj.com/resourcehacker). Version 3.60 supports also 64bit executables.
 
-The *new* method works like this:
-
-# create a starpack: tclkit sdx.kit wrap gorilla.exe -runtime tclkit-8.5.9-win32.upx.exe
-# cp gorilla.exe gorilla[_version_].exe
-# upx -d gorilla[_version_].exe
-# start the Windows program _Resource Hacker_ (http://delphi.icm.edu.pl/ftp/tools/ResHack.zip) with GUI (in a VirtualBox window), drag gorilla[_version_].exe into it
+# create a starpack: tclkit sdx.kit wrap gorilla.exe -runtime <Windows-toolkit>.exe
+# start the Windows program _Resource Hacker_ and open _gorilla.exe_
 # Search "Icon groups -> Tk -> 1033, rightclick the group and choose "Replace Resource ..."
 # click "Open file with new icon ..." and choose as source _sources/pics/gorilla.ico_ in Gorilla's installation directory
 # edit "Version Info"
-# save the edited exe file
-# upx --best --compress-resources=0 gorilla[_version_].exe
+# save
+
 
 
