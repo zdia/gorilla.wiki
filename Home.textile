@@ -29,7 +29,7 @@ For a *FreeBSD* port (version 1.5.3.4) look at the "FreeBSD's ports site":http:/
 For a *Ubuntu* package (version 1.5.3.4-1) see here: "http://packages.ubuntu.com/oneiric/password-gorilla":http://packages.ubuntu.com/oneiric/password-gorilla
 
 To get access to a pwsafe database on your *smartphone* you can try the following products:
-* Jorge Vasquez has just release version 1.2.0 of _pwSafe_, an open source Password Safe port for *iPhone, iPad and iPod Touch*. It is free with iTunes file sharing, email attachment loading and manual Dropbox copying. For bidirectional automatic Dropbox sync there's a $1.99 in-app purchase option. App Store link: "http://itunes.apple.com/us/app/pwsafe-password-safe-for-ios/id440783112?mt=8&ls=1":http://itunes.apple.com/us/app/pwsafe-password-safe-for-ios/id440783112?mt=8&ls=1. Official website: http://app77.com/pwSafe/
+* Jorge Vasquez has just release version 1.2.0 of _pwSafe_, an open source Password Safe port for *iPhone, iPad and iPod Touch*. It costs $1,99 with iTunes file sharing, email attachment loading and manual Dropbox copying. For bidirectional automatic Dropbox sync there's a $1.99 in app purchase option. App Store link: "http://itunes.apple.com/us/app/pwsafe-password-safe-for-ios/id440783112?mt=8&ls=1":http://itunes.apple.com/us/app/pwsafe-password-safe-for-ios/id440783112?mt=8&ls=1. Official website: http://app77.com/pwSafe/
 
 * _Dropsafe_ is another PasswordSafe-compatible product made for the iOS platform (*iPhone, iPad, iPod*) and used in conjunction with Dropbox, written by Smith Surasmith and available in iTunes at "http://itunes.apple.com/us/app/dropsafe/id440414160?mt=8&ls=1":http://itunes.apple.com/us/app/dropsafe/id440414160?mt=8&ls=1. 
 
@@ -54,6 +54,7 @@ h2. Versions
 
 *1.5.3.7 (in work)*
 
+* integration of FreeBSD port*
 * modify gorilla.ico to suit higher graphic resolutions
 
 *1.5.3.6 (released Tue Jan 10 2012)*
