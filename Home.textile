@@ -45,6 +45,10 @@ Older versions you can find on the following site: "http://zdia.de/packages/gori
 
 For bugs and issues, please login to "github":http://github.com/zdia/gorilla/issues. Macintosh users can also leave a message "here":http://www.scherello.de/gorilla/
 
+h2. Review
+
+<a target="_blank" href="http://www.softoxi.com/password-gorilla.html"><img src="http://www.softoxi.com/images/public/awards/award.png" border="0" alt="Password Gorilla antivirus scan report at softoxi.com"></a>
+
 h2. Dependencies
 
 For the moment your Tcl/Tk environment should have installed *Tk 8.5*.
