@@ -20,6 +20,10 @@ Executable Starkits for Linux, Mac OS X and Windows are "available":http://githu
 * gorilla[_{version}_].exe (Windows)
 * gorilla[_{version}_].zip (MacOSX)
 
+MacOSX users can use the _Macupdate_ service:
+
+!http://m1.macupdate.com/images/badge/badge_bg.png!:http://www.macupdate.com/app/mac/41532/password+gorilla
+
 *Source Code*: "Here":http://github.com/zdia/gorilla/tree/master you can check if the sources of the program are clean. Don't worry, there is no 10 Mb of C source code but about 300 KB of Tcl/Tk Script Code.
 
 For *Debian packages* (version 1.5.3.4) see here: "http://packages.debian.org/sid/password-gorilla":http://packages.debian.org/sid/password-gorilla
