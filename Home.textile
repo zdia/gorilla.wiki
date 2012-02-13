@@ -53,8 +53,6 @@ h2. Reviews
 
 <a target="_blank" href="http://www.softoxi.com/password-gorilla.html"><img src="http://www.softoxi.com/images/public/awards/award.png" border="0" alt="Password Gorilla antivirus scan report at softoxi.com"></a> 
 
-!http://m1.macupdate.com/images/badge/badge_bg.png! gives !http://m1.macupdate.com/images/badge/stars5.gif!
-
 h2. Dependencies
 
 For the moment your Tcl/Tk environment should have installed *Tk 8.5*.
