@@ -28,7 +28,7 @@ MacOSX users can use the _Macupdate_ service:
 
 For *Debian packages* (version 1.5.3.4) see here: "http://packages.debian.org/sid/password-gorilla":http://packages.debian.org/sid/password-gorilla
 
-For a *FreeBSD* port (version 1.5.3.4) look at the "FreeBSD's ports site":http://cvsweb.freebsd.org/ports/security/gorilla
+For a *FreeBSD* port (version 1.5.3.6) look at the "FreeBSD's ports site":http://cvsweb.freebsd.org/ports/security/gorilla
 
 For a *Ubuntu* package (version 1.5.3.4-1) see here: "http://packages.ubuntu.com/oneiric/password-gorilla":http://packages.ubuntu.com/oneiric/password-gorilla
 
