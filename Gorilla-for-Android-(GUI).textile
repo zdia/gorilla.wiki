@@ -2,13 +2,14 @@ David Welton's Hecl will grant access to Android's GUI
 
 First steps:
 
-emulator -avd <myimage>
+bc. emulator -avd <myimage>
+
 F2 unlocks
 
 script.hcl will source our PWGorilla test script:
 
-source gorillagui.hcl
+bc. source gorillagui.hcl
 
 For easy editing of the Gorilla scripts mount the sdcard locally:
 
-# mount -o loop sdcard.img /mnt
+bc. # mount -o loop sdcard.img /mnt
