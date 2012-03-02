@@ -48,6 +48,22 @@ From now on it will be enough to just edit the Gorilla script on the sdcard repe
 * put it to the sdcard with: _adb push gorillagui.hcl /script/gorillagui.hcl_
 * launch Hecl and see the results
 
+h4. Viewing the error output
+
+The best way to get information about how the application works is to dedicate a console terminal to the continuous logcat output:
+
+bc. adb logcat
+
+Not only the Hecl command _androidlog <message>_ will show its results but all the _System.out.println("message");_ commands can be seen in this way.
+
+h4. Force stop the application
+
+Testing the callbacks is a bit tedious because they will stay unchanged after a restart. You have to select the _Force stop_ menu to clear the memory. Or try to kill the pid:
+
+bc. adb shell
+# ps
+# kill -9 <pid>
+
 h3. Screen #1: OpenDialog
 
 The first activity will be to create a screen with a text line and three buttons. The skeleton file can be found under the branch _android_ at https://github.com/zdia/hecl/blob/android/projects/PWGorilla/gorillagui.hcl:
@@ -90,6 +106,9 @@ main
 p. And here is a screenshot of the result:
 
 !http://zdia.de/images/screenshots/Android/OpenDialog.png!
+
+h3. Adding the button callbacks
+
 
 p. will be continued ...
 
