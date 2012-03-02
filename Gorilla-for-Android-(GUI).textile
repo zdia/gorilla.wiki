@@ -1,4 +1,4 @@
-David Welton's Hecl will also grant access to the Android's GUI
+David Welton's Hecl will also grant access to the Android's GUI. Although it is recommended to develop GUI widgets by help of XML definition files we will follow the direct command way because it is easier to push just the changes to a single script file then to compile and install the whole application: The XML sources have to be compiled in.
 
 h3. Basic steps:
 
