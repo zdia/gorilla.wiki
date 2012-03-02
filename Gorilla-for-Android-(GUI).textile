@@ -1,4 +1,4 @@
-David Welton's Hecl will grant access to Android's GUI
+David Welton's Hecl will also grant access to the Android's GUI
 
 h3. Basic steps:
 
@@ -10,15 +10,42 @@ To continue we unlock Android with pressing F2.
 
 h4. Reading the sdcard
 
-For read access for the sdcard contents mount the sdcard locally:
+To get read access for the sdcard contents mount the sdcard locally:
 
 bc. # mount -o loop sdcard.img /mnt
 
+h4. Preparing Hecl-debug.apk to read script files on the scdard
+
+Be sure that res/raw/script.hcl in Hecl.apk will have this content:
+
+bc. source /sdcard/gorillagui.hcl
+
+Unfortunately the procedure recommended in android/readme to modify the Hecl.apk by just modifying it by a _zip_ command does not work:
+
+bq. $ zip -r bin/Hecl-debug.apk res/raw/script.hcl 
+  adding: res/raw/script.hcl (stored 0%)
+$ adb install Hecl-debug.apk
+1559 KB/s (908591 bytes in 0.569s)
+	pkg: /data/local/tmp/Hecl-debug.apk
+Failure [INSTALL_PARSE_FAILED_NO_CERTIFICATES]
+
+adb logcat shows:
+
+bq. Package org.hecl.android has no certificates at entry res/raw/script.hcl; ignoring!
+
+So we have to recompile the Hecl.apk with the modified _script.hcl_ (which finally will be our application script ...)
+
+bc. ant android-reinstall
+
 h4. Writing and testing the code
 
-Because the start script _res/raw/script.hcl_ of the Hecl.apk package is modified to source our PWGorilla script it will be enough to just edit the Gorilla script:
+From now on it will be enough to just edit the Gorilla script on the sdcard repeating these steps:
 
-So we have to repeat these steps:
 * edit the gorillagui.hcl script
-* put it to the sdcard with: adb push gorillagui.hcl /script/gorillagui.hcl
+* put it to the sdcard with: _adb push gorillagui.hcl /script/gorillagui.hcl_
 * launch Hecl and see the results
+
+h3. Screen #1: OpenDialog
+
+will be continued ...
+
