@@ -20,6 +20,9 @@ Be sure that res/raw/script.hcl in Hecl.apk will have this content:
 
 bc. source /sdcard/gorillagui.hcl
 
+Note: The _source_ command is not available at the master branch. Choose the branch _android_ on the fork 
+"https://github.com/zdia/hecl":https://github.com/zdia/hecl to get the patched source code files.
+
 Unfortunately the procedure recommended in android/readme to modify the Hecl.apk by just modifying it by a _zip_ command does not work:
 
 bq. $ zip -r bin/Hecl-debug.apk res/raw/script.hcl 
