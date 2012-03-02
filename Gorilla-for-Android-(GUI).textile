@@ -50,5 +50,46 @@ From now on it will be enough to just edit the Gorilla script on the sdcard repe
 
 h3. Screen #1: OpenDialog
 
-will be continued ...
+The first activity will be to create a screen with a text line and three buttons. The skeleton file can be found under the branch _android_ at https://github.com/zdia/hecl/blob/android/projects/PWGorilla/gorillagui.hcl:
+
+bc.. proc openDialog {} {
+  # screen #1: Open - New - Exit
+  
+  set context [activity]
+  set layoutparams [linearlayoutparams -new {FILL_PARENT WRAP_CONTENT}]
+  
+  set openDialogLayout [linearlayout -new $context -layoutparams $layoutparams]
+  $openDialogLayout setorientation VERTICAL
+  # Note: view orientation can be changed by click
+  # better to provide also horizontal orientation
+ 
+  $openDialogLayout addview [textview -new $context -text "\n Select a task:\n" \
+    -layoutparams $layoutparams -textsize 14.0]
+  $openDialogLayout addview [button -new $context -text "Open" \
+    -layoutparams $layoutparams]
+  $openDialogLayout addview [button -new $context -text "New" \
+    -layoutparams $layoutparams]
+  $openDialogLayout addview [button -new $context -text "Exit" \
+    -layoutparams $layoutparams]
+         
+ [activity] setcontentview $openDialogLayout
+
+}
+
+proc main {} {
+  global context
+  
+  [activity] settitle "Password Gorilla"
+  
+  openDialog
+ 
+}
+
+main
+
+p. And here is a screenshot of the result:
+
+!http://zdia.de/images/screenshots/Android/OpenDialog.png!
+
+p. will be continued ...
 
