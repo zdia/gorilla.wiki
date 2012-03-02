@@ -1,15 +1,24 @@
 David Welton's Hecl will grant access to Android's GUI
 
-First steps:
+h3. Basic steps:
+
+h4. Start the emulator
 
 bc. emulator -avd <myimage>
 
-F2 unlocks
+To continue we unlock Android with pressing F2.
 
-script.hcl will source our PWGorilla test script:
+h4. Reading the sdcard
 
-bc. source gorillagui.hcl
-
-For easy editing of the Gorilla scripts mount the sdcard locally:
+For read access for the sdcard contents mount the sdcard locally:
 
 bc. # mount -o loop sdcard.img /mnt
+
+h4. Writing and testing the code
+
+Because the start script _res/raw/script.hcl_ of the Hecl.apk package is modified to source our PWGorilla script it will be enough to just edit the Gorilla script:
+
+So we have to repeat these steps:
+* edit the gorillagui.hcl script
+* put it to the sdcard with: adb push gorillagui.hcl /script/gorillagui.hcl
+* launch Hecl and see the results
