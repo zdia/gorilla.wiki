@@ -66,6 +66,8 @@ bc. adb shell
 
 h3. Screen #1: OpenDialog
 
+h4. The layout
+
 The first activity will be to create a screen with a text line and three buttons. The skeleton file can be found under the branch _android_ at https://github.com/zdia/hecl/blob/android/projects/PWGorilla/gorillagui.hcl:
 
 bc.. proc openDialog {} {
@@ -107,8 +109,29 @@ p. And here is a screenshot of the result:
 
 !http://zdia.de/images/screenshots/Android/OpenDialog.png!
 
-h3. Adding the button callbacks
+h4. Adding the button callbacks
 
+Define a callback procedure which will be called by a button click. In this example it will just return the passed name of the button.
 
+bc. proc openCallback { option button } {
+    androidlog "you pressed option: $option"
+}
+
+Then send the callback to the _onClickListener_ method of the button object, e.g.:
+
+bc.. 
+  set exitButton [button -new $context -text "Exit" \
+    -layoutparams $layoutparams]
+    
+  $exitButton setonclicklistener [callback -new [list [ list openCallback "exit" ]]]
+
+p. Note: In Hecl you can code it also in this way:
+
+bc.. 
+  set exitButton [button -new $context -text "Exit" \
+    -layoutparams $layoutparams \
+    -onclicklistener [callback -new [list [ list openCallback "exit" ]]]
+  ]
+    
 p. will be continued ...
 
