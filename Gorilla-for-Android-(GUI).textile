@@ -48,13 +48,13 @@ From now on it will be enough to just edit the Gorilla script on the sdcard repe
 * put it to the sdcard with: _adb push gorillagui.hcl /script/gorillagui.hcl_
 * launch Hecl and see the results
 
-h4. Viewing the error output
+h4. Debugging
 
 The best way to get information about how the application works is to dedicate a console terminal to the continuous logcat output:
 
 bc. adb logcat
 
-Not only the Hecl command _androidlog <message>_ will show its results but all the _System.out.println("message");_ commands can be seen in this way.
+Not only the Hecl command _androidlog <message>_ will show its results but all the _System.out.println("message");_ and _puts $string_ commands can be seen in this way.
 
 h4. Force stop the application
 
@@ -144,6 +144,43 @@ bc. proc openCallback { option button } {
 which is based on the Android Toast widget and will look like that:
 
 !http://zdia.de/images/screenshots/Android/alert.png!
+
+h3. Screen #2: File Selection
+
+Unfortunately there is no Android API for a file dialog but Hecl offers different _file.*_ commands. To get the filenames in the folder /sdcard we can code:
+
+bc.   set path "/sdcard"
+  file.cd $path
+  set fileNames [file.list "./"]
+
+For the presentation of the filenames we will use the Android _listview_ widget with the Hecl command _basiclist_ which will be populated with our list of filenames:
+
+bc..  set context [activity]
+  [activity] settitle "Password Gorilla - Select Database"
+  
+  set layoutparams [linearlayoutparams -new {FILL_PARENT WRAP_CONTENT} ]
+  set filesLayout [linearlayout -new $context -layoutparams $layoutparams]
+  $filesLayout setorientation VERTICAL
+
+  set filesListview [basiclist $context $fileNames \
+    -layoutparams $layoutparams]
+  $filesListview requestfocus
+  
+  set tv [textview -new $context \
+       -text " Path: $path" \
+       -layoutparams $layoutparams -textsize 12.0 ]
+  $tv setTypeface 1 1 ;# Note: settypeface will cause error!
+  $tv setTextColor -256 ;# yellow
+  # Note: background in textview can only be set by XML definition file
+  
+  $filesLayout addview $tv
+  $filesLayout addview $filesListview
+
+  [activity] setcontentview $filesLayout
+
+p. The result looks like this:
+
+!http://zdia.de/images/screenshots/Android/filelist.png!
 
 p. will be continued ...
 
