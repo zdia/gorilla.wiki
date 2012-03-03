@@ -133,5 +133,17 @@ bc..
     -onclicklistener [callback -new [list [ list openCallback "exit" ]]]
   ]
     
+h4. Alert
+
+The command _androidlog_ is good for the developer but the user will prefer an alert:
+
+bc. proc openCallback { option button } {
+  alert "You have pressed option: $option"
+}
+
+which is based on the Android Toast widget and will look like that:
+
+!http://zdia.de/images/screenshots/Android/alert.png!
+
 p. will be continued ...
 
