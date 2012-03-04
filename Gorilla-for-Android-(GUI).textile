@@ -64,9 +64,29 @@ bc. adb shell
 # ps
 # kill -9 <pid>
 
-h3. Screen #1: OpenDialog
+h3. Layout implementation
 
-h4. The layout
+h4. Preliminary considerations
+
+Every screen in Android consists of an _activity_ and a _layout_. After launching Hecl the main activity and its context can be saved by
+
+bc. set context [activity]
+
+This variable can be global because all other activities play in the same context. The layout will be defined in general by lines like these:
+
+bc.   set layoutparams [linearlayoutparams -new {FILL_PARENT WRAP_CONTENT}] 
+  set myActivityLayout [linearlayout -new $context -layoutparams $layoutparams]
+  $myActivityLayout addview $myView
+  ...
+
+If we create a new activity, e.g. in a callback, we use the command:
+
+bc.   global context
+  newActivity $context myProcedureForTheNewScreen
+
+Hecl will call a new interpreter activity _SubHecl_ which is already declared in Hecl's _AndroidManifest.xml_.
+
+h4. Screen #1: OpenDialog
 
 The first activity will be to create a screen with a text line and three buttons. The skeleton file can be found under the branch _android_ at https://github.com/zdia/hecl/blob/android/projects/PWGorilla/gorillagui.hcl:
 
