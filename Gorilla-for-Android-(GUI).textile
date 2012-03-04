@@ -68,7 +68,7 @@ h3. Layout implementation
 
 h4. Preliminary considerations
 
-Every screen in Android consists of an _activity_ and a _layout_. After launching Hecl the main activity and its context can be saved by
+Every screen in Android consists of an _activity_ and a _layout_. The activity's context has to be saved because the layouts refer to it:
 
 bc. set context [activity]
 
@@ -85,6 +85,8 @@ bc.   global context
   newActivity $context myProcedureForTheNewScreen
 
 Hecl will call a new interpreter activity _SubHecl_ which is already declared in Hecl's _AndroidManifest.xml_.
+
+*Note:* At present (March 2012) there is only one sublevel available, i.e. Hecl and Subhecl.
 
 h4. Screen #1: OpenDialog
 
