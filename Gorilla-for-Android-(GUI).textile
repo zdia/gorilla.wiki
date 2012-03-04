@@ -202,5 +202,19 @@ p. The result looks like this:
 
 !http://zdia.de/images/screenshots/Android/filelist.png!
 
+To answer to the user's click action we still have to add a callback procedure which will open a clicked database item:
+
+bc. proc openDB { args } {
+  # listview textview positionId rowId
+  puts "openDB args: $args"
+}
+
+The parameter _positionId_ will allow us to index the selected file in our list _fileNames_.
+
+For our layout part _filesListview_ which we had defined with Hecl's Android command _basiclist_ we can install the callback in this way:
+
+bc.   set selectFileCallback [callback -new [list [list openDB]]]
+  $filesListview setonitemclicklistener $selectFileCallback
+
 p. will be continued ...
 
