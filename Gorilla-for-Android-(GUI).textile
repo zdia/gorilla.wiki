@@ -66,7 +66,7 @@ bc. adb shell
 
 h3. Display at Launch Time
 
-If the icon is to be found e.g. as _res/drawable/gorilla72.png_ you insert the icon name without extension:
+For high resolution a 72x72.png format is recommended. If the icon is to be found e.g. as _res/drawable/gorilla72.png_ you insert the icon name without extension:
 
 bc.  <application android:icon="@org.hecl.android:drawable/gorilla72">
 
