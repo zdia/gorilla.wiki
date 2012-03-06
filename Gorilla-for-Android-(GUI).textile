@@ -75,46 +75,102 @@ bc. set context [activity]
 
 will save the context pointer to the main interpreter _Hecl_ whereas
 
-bc. newActivity $parentcontext code
+bc. newActivity $parentcontext $code
 
-will force the interpreter _subhecl_ to interpret _code_ inside a new activity.
+will force the interpreter _subhecl_ to interpret _$code_ inside a new activity.
 
 But our application may need more activities, i.e. more screens.
 
-The following steps will enable us to create our own activities as newly defined _subhecls_:
+The following steps will enable us to create our own activities by using _subhecls_:
 
-* edit/save SubHecl.java as nameOfActivity.java
+*1)* Every Android activity has to be declared in the file _AndroidManifest.xml_ before it can be used by the application code. The generic layout for activities _FirstActivity, SecondActivity_ and so on would therefore look somethink like this:
 
-bc. public class *nameOfActivity* extends Hecl
-
-* define the new activity in Hecl.java
-bc.    protected void createCommands(Interp i) throws HeclException {
- 	JavaCmd.load(interp, "org.hecl.android.Hecl", "hecl");
- 	JavaCmd.load(interp, "org.hecl.android.SubHecl", "subhecl");
- 	JavaCmd.load(interp, "org.hecl.android.LoginContent", "logincontent");
-    }
-
-* add the new activity to AndroidManifest.xml
-
-bc. <activity android:name="org.hecl.android.LoginContent" android:label="LoginContent"
+bc.. <manifest xmlns:android="http://schemas.android.com/apk/res/android"
+  package="org.hecl.android"
+    ...
+    <activity android:name="org.hecl.android.Hecl" android:label="Hecl"
       android:configChanges="orientation|keyboardHidden">
       <intent-filter>
-	<action android:name="android.intent.action.MAIN" />
+         <action android:name="android.intent.action.MAIN" />
+         <category android:name="android.intent.category.LAUNCHER" />
       </intent-filter>
     </activity>
 
-* modify lib.hcl
+    <activity android:name="org.hecl.android.FirstActivity" android:label="FirstActivity"
+      android:configChanges="orientation|keyboardHidden">
+      <intent-filter>
+        <action android:name="android.intent.action.MAIN" />
+      </intent-filter>
+    </activity>
 
-bc. proc myActivity {name context code} {
-    set h [[*name*] -new [list]]
+    <activity android:name="org.hecl.android.SecondActivity" android:label="SecondActivity"
+      android:configChanges="orientation|keyboardHidden">
+      <intent-filter>
+        <action android:name="android.intent.action.MAIN" />
+      </intent-filter>
+    </activity>
+    ...
+</manifest>
+
+p. *2)* In order to get access to this activities in a flexible way the procedure _newActivity_ in the file _res/raw/lib.hcl_ has to be modified:
+
+bc. proc newActivity {context code} {
+    set h [subhecl -new [list]]
     set intent [intent -new [list]]
     $intent setclass $context [$h getclass]
     $h setmailbox $code
     $context startActivity $intent
 }
 
-* ant android-reinstall
-* code should look like ...
+This procedure will get an additional parameter _name_ and will be modified to:
+
+bc.. proc newActivity { name context code} {
+  # name -- name of activity like declared in AndroidManifest.xml
+  # context -- oldcontext of parent activity
+  # code -- code to be executed, in general a procedure
+
+    set h [$name -new [list]]
+    set intent [intent -new [list]]
+    $intent setclass $context [$h getclass]
+    $h setmailbox $code
+    $context startActivity $intent
+}
+
+p. An activity defined in the _AndroidManifest.xml_ can now be called by this command:
+
+bc. newActivity firstactivity $oldcontext $code
+
+To work like before the original _res/raw/script.hcl_ has then to be changed in line 628 from:
+
+bc. newActivity $context $procname
+
+to:
+
+bc. newActivity subhecl $context $procname
+
+*3)* We still have to create a Java class _FirstActivity_ and let the Hecl interpreter know that there exists a command _firstactivity_.
+
+For this purpose just copy the file _hecl/android/src/org/hecl/android/SubHecl.java_ to _FirstActivity.java_ and change the line
+
+bc. public class SubHecl extends Hecl
+
+to:
+
+bc. public class FirstActivity extends Hecl
+
+*4)* Finally we load this class into the Hecl interpreter. We add our _FirstActivity.class_ under the name _firstactivity_ to _Hecl.java_:
+
+bc.    protected void createCommands(Interp i) throws HeclException {
+     JavaCmd.load(interp, "org.hecl.android.Hecl", "hecl");
+     JavaCmd.load(interp, "org.hecl.android.SubHecl", "subhecl");
+     JavaCmd.load(interp, "org.hecl.android.FirstActivity", "firstactivity"
+    }
+
+*5)* So Hecl will know now the new command _firstactivity_ and after having recompiled _Hecl for Android_ we can add our first activity to Android's activity stack:
+
+bc. newActivity firstactivity $oldcontext $code
+
+h4. Layout
 
 The layout will be defined in general by lines like these:
 
@@ -122,8 +178,6 @@ bc.   set layoutparams [linearlayoutparams -new {FILL_PARENT WRAP_CONTENT}]
   set myActivityLayout [linearlayout -new $context -layoutparams $layoutparams]
   $myActivityLayout addview $myView
   ...
-
-
 
 h4. Screen #1: OpenDialog
 
