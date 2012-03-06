@@ -64,6 +64,16 @@ bc. adb shell
 # ps
 # kill -9 <pid>
 
+h3. Display at Launch Time
+
+If the icon is to be found e.g. as _res/drawable/gorilla72.png_ you insert the icon name without extension:
+
+bc.  <application android:icon="@org.hecl.android:drawable/gorilla72">
+
+The launch name will be given by _android:label_:
+
+bc.    <activity android:name="org.hecl.android.Hecl" android:label="Password Gorilla"
+
 h3. Layout implementation
 
 h4. Managing activities
