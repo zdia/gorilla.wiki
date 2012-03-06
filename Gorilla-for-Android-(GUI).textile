@@ -66,27 +66,64 @@ bc. adb shell
 
 h3. Layout implementation
 
-h4. Preliminary considerations
+h4. Managing activities
 
-Every screen in Android consists of an _activity_ and a _layout_. The activity's context has to be saved because the layouts refer to it:
+At present (March 2012, version 0.9) there is only one sublevel available, i.e. 
+_AndroidManifest.xml_ defines just the two acticities _Hecl_ and _Subhecl_. The first call of
 
 bc. set context [activity]
 
-This variable can be global because all other activities play in the same context. The layout will be defined in general by lines like these:
+will save the context pointer to the main interpreter _Hecl_ whereas
+
+bc. newActivity $parentcontext code
+
+will force the interpreter _subhecl_ to interpret _code_ inside a new activity.
+
+But our application may need more activities, i.e. more screens.
+
+The following steps will enable us to create our own activities as newly defined _subhecls_:
+
+* edit/save SubHecl.java as nameOfActivity.java
+
+bc. public class *nameOfActivity* extends Hecl
+
+* define the new activity in Hecl.java
+bc.    protected void createCommands(Interp i) throws HeclException {
+ 	JavaCmd.load(interp, "org.hecl.android.Hecl", "hecl");
+ 	JavaCmd.load(interp, "org.hecl.android.SubHecl", "subhecl");
+ 	JavaCmd.load(interp, "org.hecl.android.LoginContent", "logincontent");
+    }
+
+* add the new activity to AndroidManifest.xml
+
+bc. <activity android:name="org.hecl.android.LoginContent" android:label="LoginContent"
+      android:configChanges="orientation|keyboardHidden">
+      <intent-filter>
+	<action android:name="android.intent.action.MAIN" />
+      </intent-filter>
+    </activity>
+
+* modify lib.hcl
+
+bc. proc myActivity {name context code} {
+    set h [[*name*] -new [list]]
+    set intent [intent -new [list]]
+    $intent setclass $context [$h getclass]
+    $h setmailbox $code
+    $context startActivity $intent
+}
+
+* ant android-reinstall
+* code should look like ...
+
+The layout will be defined in general by lines like these:
 
 bc.   set layoutparams [linearlayoutparams -new {FILL_PARENT WRAP_CONTENT}] 
   set myActivityLayout [linearlayout -new $context -layoutparams $layoutparams]
   $myActivityLayout addview $myView
   ...
 
-If we create a new activity, e.g. in a callback, we use the command:
 
-bc.   global context
-  newActivity $context myProcedureForTheNewScreen
-
-Hecl will call a new interpreter activity _SubHecl_ which is already declared in Hecl's _AndroidManifest.xml_.
-
-*Note:* At present (March 2012) there is only one sublevel available, i.e. Hecl and Subhecl.
 
 h4. Screen #1: OpenDialog
 
