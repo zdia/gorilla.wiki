@@ -319,5 +319,22 @@ For our layout part _filesListview_ which we had defined with Hecl's Android com
 bc.   set selectFileCallback [callback -new [list [list openDB]]]
   $filesListview setonitemclicklistener $selectFileCallback
 
+*Note:* The Hecl Android command _basiclist_ uses a __static__ arrayadapter and therefore it will not be possible to clear the passed list and add new ones. If you want __dynamic__ arrayadapters which can be modified e.g. inside a callback you have to construct the adapter without a list:
+
+bc. set filesAdapter [arrayadapter -new \
+		[list $context [reslookup R.layout.list_item] ] ]
+
+The adapter has to be populated afterwards, e.g.:
+
+bc.  foreach file $fileNames {
+    $filesAdapter add $file
+  }  
+
+Now it will be possible to clear it and repopulate it:
+
+bc. $filesAdapter clear
+$filesAdapter add "newitem"
+
+
 p. will be continued ...
 
