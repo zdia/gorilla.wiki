@@ -65,6 +65,7 @@ h2. Versions
 * integration of FreeBSD port*
 * modify gorilla.ico to suit higher graphic resolutions
 * Added help menu entry: _Look for Update_
+* Fixes for issues #78-82
 
 *1.5.3.6 (released Tue Jan 10 2012)*
 
