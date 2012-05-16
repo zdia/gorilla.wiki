@@ -137,3 +137,8 @@ h2. Versions
 * Using the OO facilities of Tcl/Tk 8.6
 * Creating an actualized gorilla.deb package - preliminary .deb build script in utilities/ directory of branch "pre-release"
 * Port to Android
+* Enlarge source code documentation for Ruff!
+* use critcl v3
+* critcl version for optimized Twofish C code
+* dismiss vwait dependencies
+
