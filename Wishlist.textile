@@ -93,3 +93,13 @@ p. Yes, I think so.  The variety of default key-bindings is amazing.  Thank you 
 
 p. (rle 2011-07-30) Note that in most Xwindows window managers, if the window manager binds to a keystroke for one of its own functions, the keystroke becomes invisible to applications (the WM consumes the keystroke, and typically does not pass it along).  As well, in most window managers, there is no easy way for an app to "unbind" a window manager keystroke for itself.  Plus, typically, any such "unbind" operation would be specific to that one window manager and therefore not generally applicable on all systems.  So if Meta-Delete and Meta-Backspace are bound by your WM to kill-workspace, you would have to convince the WM to stop binding those if you wanted to use them in PWGorilla.
 <hr>
+
+7. I would love it if gorilla could convert a file from passwordsafe-version-2 to passwordsafe-version-3 via command line.
+
+AFAIK, gorilla is the only linux program that can write passwordsafe-version-3 files.  But as an old-timer command-line user, I use a different program to manage my primary passwordsafe (version 2) database.  Sometimes I need to access my passwords from my iTouch without internet access, but the iOS versions of passwordsafe only read version-3 files.  I use gorilla to convert it from version 2 to version 3, but it's a multi-step GUI process.  I would really appreciate it if a command-line option (or some sort of internal scripting language) could do
+
+gorilla --convert-v2-to-v3 .pwsafe.dat .pwsafe.psafe3
+
+and save me a few steps and a slow gui connection.
+
+<hr>
