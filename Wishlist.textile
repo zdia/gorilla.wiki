@@ -113,3 +113,6 @@ It needs the gorilla source unpacked, Tcl 8.5 installed, and Itcl installed.
 If you want to run it from somewhere other that the directory containing gorilla.tcl, then replace both instances of "[ pwd ]" in the source with the full path to the directory that contains gorilla.tcl.
 
 ***
+(hymie, 2012-10-04) Rich -- That is awesome!  Thank you very much.
+
+<hr>
