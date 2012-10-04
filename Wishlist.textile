@@ -106,4 +106,10 @@ and save me a few steps and a slow gui connection.
 
 bq. Ok, we will think about it (zdia, 2012-10-2)
 
+bq. (Rich, 2012-10-04) Try the code at https://gist.github.com/3830921.  At the moment it is intended to be run directly from the same directory as gorilla.tcl.  Usage is:
+    pwsafe-convert.tcl input-file output-file
+The one negative is that it has to use the terminal to obtain the password, and Tcl does not have any built in way to turn off terminal echo, so be careful about where you actually use it.
+It needs the gorilla source unpacked, Tcl 8.5 installed, and Itcl installed.
+If you want to run it from somewhere other that the directory containing gorilla.tcl, then replace both instances of "[ pwd ]" in the source with the full path to the directory that contains gorilla.tcl.
+
 ***
