@@ -114,5 +114,11 @@ If you want to run it from somewhere other that the directory containing gorilla
 
 ***
 (hymie, 2012-10-04) Rich -- That is awesome!  Thank you very much.
+***
+(Rich, 2012-10-06) You are welcome.  If you are running it under Linux, I just realized you can make a small change to turn off the password echo if you want.  Immediately before the line: "gets stdin password" add this line:
+  exec stty -echo
+And immediately after the line: "gets stdin password" add this line:
+  exec stty echo
+This is Linux/Unix specific however, because it is actually executing the external "stty" command that should be installed.  I have no idea if it would work under MacOS.
 
 <hr>
