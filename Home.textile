@@ -66,6 +66,7 @@ h2. Versions
 * modify gorilla.ico to suit higher graphic resolutions
 * Added help menu entry: _Look for Update_
 * Fixes for issues #78-82
+* Added Portoguese language
 
 *1.5.3.6 (released Tue Jan 10 2012)*
 
