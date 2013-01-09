@@ -51,7 +51,8 @@ For bugs and issues, please login to "github":http://github.com/zdia/gorilla/iss
 
 h2. Reviews
 
-<a target="_blank" href="http://www.softoxi.com/password-gorilla.html"><img src="http://www.softoxi.com/images/public/awards/award.png" border="0" alt="Password Gorilla antivirus scan report at softoxi.com"></a> 
+<a target="_blank" href="http://www.softoxi.com/password-gorilla.html"><img src="http://www.softoxi.com/images/public/awards/award.png" border="0" alt="Password Gorilla at softoxi.com"></a> <a target="_blank" href="http://www.howtoanswer.com/password-gorilla--85.html"><img src="http://www.howtoanswer.com/articles/logo/howtoanswer-logo-a3.png" border="0" alt="Password Gorilla at howtoanswer.com"></a>
+
 
 h2. Dependencies
 
