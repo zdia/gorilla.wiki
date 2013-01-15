@@ -10,7 +10,7 @@ The convenience of Password Gorilla allows you to choose different, non-intuitiv
 
 Password Gorilla is a Tcl/Tk application which can run on Linux, Windows and Mac OS X. The source files written are supposed to be compatible between platforms. They are tested to run on Linux kernel <= 2.6.30.5, Windows XP, Windows 7 and Mac OS X 10.6.x/Lion So it is possible to work with this password manager in heterogenous environments. The Password Gorilla generated database is besides compatible to actual Password Safe 3.2 databases. The password is _SHA256_ protected and the database contents are encrypted with Bruce Schneier's _Twofish_  algorithm. Brute force attacks are prevented by _key stretching_.
 
-A help file (English) is integrated.
+A help file (English, Italian, Portuguese) is integrated.
 
 *Standalone versions*
 
