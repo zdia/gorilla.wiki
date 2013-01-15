@@ -1,8 +1,8 @@
 Beginning in 2013, packaged file releases of Password Gorilla will
 additionally be protected by a GPG (Gnu Privacy Guard:
 http://www.gnupg.org/) signature.  This signature can be utilized to verify
-that the contents you have downloaded from a repository has not been
-modified from that which was released.
+that the contents you have downloaded from a repository have not been
+modified from that which were released.
 
 In order to fully verify that no changes have been made to a downloaded
 file, you will first need to import the Password Gorilla GPG key below into
@@ -14,7 +14,7 @@ documentation for your particular favorite to learn how to import a GPG key.
 ## How to verify
 
 Once you have imported the Password Gorilla key, verification is a simple
-process.  First, download a Password Gorilla file distribition as well as
+process.  First, download a Password Gorilla file distribution as well as
 the associated .sig file, e.g.:
 
     PasswordGorilla-version.x.y.z.exe
@@ -40,7 +40,7 @@ If you have not marked the Password Gorilla key on your keyring as
 The "WARNING" is expected, and simply means that you have not told GPG you
 "trust" the Password Gorilla key.  How to indicate "trust" of the key to GPG
 is beyond the scope of this page, please refer to your GPG or GPG interface
-documentation for details if you wish to persue indicating a "trust" of the
+documentation for details if you wish to pursue indicating a "trust" of the
 Password Gorilla key.
 
 ## Importing the Password Gorilla key
@@ -57,7 +57,7 @@ below has been copied.
 ## Password Gorilla GPG key
 
 Below is the GPG key that is used to sign Password Gorilla release files.
-Copy everything below beginning with the first hypnen (-) character all the
+Copy everything below beginning with the first hyphen (-) character all the
 way to the final hyphen character into a text file on your computer in order
 to import this key into GPG:
 
