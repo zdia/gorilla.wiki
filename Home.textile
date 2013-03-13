@@ -12,24 +12,28 @@ Password Gorilla is a Tcl/Tk application which can run on Linux, Windows and Mac
 
 A help file (English, Italian, Portuguese) is integrated.
 
-*Standalone versions*
+*Standalone versions:* Executable Starkits for those who do not want to install a full Tcl/Tk environment on their computers are available at:
 
-Executable Starkits for those who do not want to install a full Tcl/Tk environment on their computers are available at:
+"http://www.zdia.de/downloads/gorilla/":http://www.zdia.de/downloads/gorilla/
+"http://gorilla.dp100.com/downloads/":http://gorilla.dp100.com/downloads/
 
-http://www.zdia.de/downloads/gorilla/
-http://gorilla.dp100.com/downloads/
+<font color = red>*Note*: Github has canceled its download service since 2013. <font color = black>
 
-<font color = red>*Note*: Github has canceled the download service since 2013. <font color = black>
+You will find platform dependent suffixes:
 
 * gorilla[_{version}_].bin (Unix)
 * gorilla[_{version}_].exe (Windows)
 * gorilla[_{version}_].zip (MacOSX)
 
-MacOSX users can use the _Macupdate_ service:
+MacOSX users can also use the _Macupdate_ service:
 
 !http://www.macupdate.com/images/badge/badge_bg.png!:http://www.macupdate.com/app/mac/41532/password+gorilla
 
-*Source Code*: In the folder of the executable you can find a zipball _gorilla[_{version}_]-.zip_. If you want to get the whole project you can clone the repository or create on the fly a zipball at "https://github.com/zdia/gorilla":https://github.com/zdia/gorilla. Don't worry, there is no 10 Mb of C source code but about 300 KB of Tcl/Tk Script Code.
+*Source Code*: In the folder of the executables you can find a zipball _gorilla[_{version}_]-.zip_. If you want to get the whole project you can clone the repository or create on the fly a zipball at "https://github.com/zdia/gorilla":https://github.com/zdia/gorilla. Don't worry, there is no 10 Mb of C source code but about 300 KB of Tcl/Tk Script Code.
+
+*Older Versions*: There are present in form of files named _gorilla.kit_ in the version folders _archive/version/_. In the folder _tclkits/_ you will find a file _tclkit-{platform}_ which will execute the program if you pass the source _gorilla.kit_ to it:
+
+bc. tclkit-<platform> gorilla.kit
 
 For *Debian packages* (version 1.5.3.4) see here: "http://packages.debian.org/sid/password-gorilla":http://packages.debian.org/sid/password-gorilla
 
@@ -48,11 +52,7 @@ These references are cited from "http://pwsafe.org/relatedprojects.shtml":http:/
 
 Interested in *Tcl/Tk*? Look at this "site":http://www.tcl.tk/software/tcltk/
 
-You can create a zipball of the source code with the actual release at "https://github.com/zdia/gorilla/":http://github.com/zdia/gorilla/
-
-Older versions you can find on the following site: "http://zdia.de/packages/gorilla/":http://zdia.de/packages/gorilla/
-
-For bugs and issues, please login to "github":http://github.com/zdia/gorilla/issues. Macintosh users can also leave a message "here":http://www.scherello.de/gorilla/
+For bugs and issues, please login to "github":https://github.com/zdia/gorilla/issues. Macintosh users can also leave a message "here":http://www.scherello.de/gorilla/
 
 h2. Reviews
 
@@ -61,14 +61,19 @@ h2. Reviews
 
 h2. Dependencies
 
-For the moment your Tcl/Tk environment should have installed *Tk 8.5*.
+If you want to use the source file with the Tcl/Tk you should have installed *Tk 8.5*.
 The standalone versions in the Download directory don't need any installation. They can be run out of the box.
 
 h2. Versions
 
-*1.5.3.7 (in work)*
+*1.6 in work*
 
-* Based on Tcl/Tk 8.5.13.0, tclkits by ActiveState (TM)
+* Code reorganization
+* New Twofish extension based on optimized C code (Drew Csillag)
+
+*1.5.3.7 (released Wed Mar 13 2013)*
+
+* Based on Tcl/Tk 8.5.13, tclkits by ActiveState (TM)
 * Compiled Sha256 and Twofish extension for FreeBSD
 * Modified gorilla.ico to suit higher graphic resolutions
 * Added help menu entry: _Look for Update_
