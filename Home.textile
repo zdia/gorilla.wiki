@@ -31,9 +31,9 @@ MacOSX users can also use the _Macupdate_ service:
 
 *Source Code*: In the folder of the executables you can find a zipball _gorilla[_{version}_]-.zip_. If you want to get the whole project you can clone the repository or create on the fly a zipball at "https://github.com/zdia/gorilla":https://github.com/zdia/gorilla. Don't worry, there is no 10 Mb of C source code but about 300 KB of Tcl/Tk Script Code.
 
-*Older Versions*: There are present in form of files named _gorilla.kit_ in the version folders _archive/version/_. In the folder _tclkits/_ you will find a file _tclkit-{platform}_ which will execute the program if you pass the source _gorilla.kit_ to it:
+*Older Versions*: There are present in form of files named _gorilla-{version}.kit_ in the version folders _archive/version/_. In the folder _tclkits/_ you will find a file _tclkit-{platform}_ which will execute the program if you pass the source _gorilla.kit_ to it:
 
-bc. tclkit-<platform> gorilla.kit
+bc. tclkit-<platform> gorilla-<version>.kit
 
 For *Debian packages* (version 1.5.3.4) see here: "http://packages.debian.org/sid/password-gorilla":http://packages.debian.org/sid/password-gorilla
 
