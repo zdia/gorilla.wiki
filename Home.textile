@@ -70,6 +70,7 @@ h2. Versions
 
 * Code reorganization
 * New Twofish extension based on optimized C code (Drew Csillag)
+* Addition of password change logging feature.
 
 *1.5.3.7 (released Wed Mar 13 2013)*
 
