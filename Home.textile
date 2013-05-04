@@ -68,6 +68,7 @@ h2. Versions
 
 *1.6 in work*
 
+* C extension stretchkey.so enabling ca. 1 million iterations in 1 sec (commit 8868060)
 * Code reorganization
 * New Twofish extension based on optimized C code (Drew Csillag)
 * Addition of password change logging feature.
