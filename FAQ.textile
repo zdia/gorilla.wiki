@@ -61,4 +61,6 @@ If you would like to know about the progress in this project, please, look at th
 
 h3. Where do I go to ask newbie questions?
 
-_unanswered_
+[RLE] Good question, and at the moment, unanswered.  Github, to the best of my knowledge, does not have any kind of forum/mail-list support, so such will have to come from elsewhere.  
+
+For the moment, we could create a "Forum" page in the wiki, but that is not a long term solution by any means.
