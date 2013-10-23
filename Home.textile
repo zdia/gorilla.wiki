@@ -1,3 +1,12 @@
+h2. 2013-10-23 - MacOS Maverick news:
+
+It seems that to launch the Mac Gorilla bundle under the new MacOS Maverick that one first needs to perform the following steps:
+
+1) Right click on the Password Gorilla.app and click "Get Info"
+2) Turn on the checkmark to "Open in 32-bit mode"
+
+Thanks go to @maxgladwell for this tip on how to launch under the new MacOS.
+
 h2. Description
 
 *Password Gorilla - a cross-platform password manager*
