@@ -7,6 +7,12 @@ It seems that to launch the Mac Gorilla bundle under the new MacOS Maverick that
 
 Thanks go to @maxgladwell for this tip on how to launch under the new MacOS.
 
+h2. 2013-11-9
+
+There is a new OSX package available at "zdia.de/downloads/gorilla/gorilla15372.zip":zdia.de/downloads/gorilla/gorilla15372.zip
+
+Feedbacks of Maverick users are highly appreciated.
+
 h2. Description
 
 *Password Gorilla - a cross-platform password manager*
