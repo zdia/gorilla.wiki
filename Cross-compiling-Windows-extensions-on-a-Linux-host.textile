@@ -1,0 +1,24 @@
+1) Build the mingw64 toolchain from scratch with the MingGW-w64 Build Script 3.5.0 to be found on "http://zeranoe.com/scripts/mingw_w64_build/mingw-w64-build-3.5.0":http://zeranoe.com/scripts/mingw_w64_build/mingw-w64-build-3.5.0 which is actually (Nov 2013) based on MinGW-w64 3.0.0 and GCC 4.8.1.
+
+bc. ./mingw-w64-build-3.5.0 --build-type=multi --default-configure --disable-shared --enable-gendef
+
+In the directories _mingw-w64-i686_ and _mingw-w64-x86_64_ you will find all the necessary toolchain binaries.
+
+2) Take the mingw64 gcc into your PATH variable and build a Windows version of Tcl to get an appropriate _libstubtcl85.a_. Note: You have to apply for Tcl 8.5.15 this patch, e.g.:
+
+"https://github.com/Alexpux/mingw-builds/blob/master/patches/tcl/tcl-8.6.1-mingwexcept.patch":https://github.com/Alexpux/mingw-builds/blob/master/patches/tcl/tcl-8.6.1-mingwexcept.patch
+
+3) Then go on to build your extension with defining the prefixes, the source, the include and the lib path, e.g.:
+
+bc. export CC=$PREFIX-gcc
+export CXX=$PREFIX-g++
+export CPP=$PREFIX-cpp
+export RANLIB=$PREFIX-ranlib
+export LD=$PREFIX-ld
+...
+
+Then finally start the build process:
+
+bc. $CC -Wall -shared -DUSE_TCL_STUBS \
+-I $TCL_INCLUDE -o my_extension.dll $SRCPATH/my_extension.c \
+-L $TCL_WIN_BUILD -ltclstub85
