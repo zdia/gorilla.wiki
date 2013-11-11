@@ -4,20 +4,37 @@ bc. ./mingw-w64-build-3.5.0 --build-type=multi --default-configure --disable-sha
 
 In the directories _mingw-w64-i686_ and _mingw-w64-x86_64_ you will find all the necessary toolchain binaries.
 
-2) Take the mingw64 gcc into your PATH variable and build a Windows version of Tcl to get an appropriate _libstubtcl85.a_. Note: You have to apply for Tcl 8.5.15 this patch, e.g.:
+2) Take the mingw64 gcc into your PATH variable, e.g. for 32bit version: 
 
-"https://github.com/Alexpux/mingw-builds/blob/master/patches/tcl/tcl-8.6.1-mingwexcept.patch":https://github.com/Alexpux/mingw-builds/blob/master/patches/tcl/tcl-8.6.1-mingwexcept.patch
+bc. export PATH="~/mingw64/mingw-w64-i686/bin:$PATH"
+
+and build a Windows version of Tcl to get an appropriate _libstubtcl85.a_. Note: You have to replace the macro _EXCEPTION_REGISTRATION_ by _TCL_EXCEPTION_REGISTRATION_ in the files _tclWin32Dll.c, tclWinChan.c_ and _tclWinFCmd.c_
+
+Alexey Pavlov is offering a patch on his github site: "https://github.com/Alexpux/mingw-builds/blob/master/patches/tcl/tcl-8.6.1-mingwexcept.patch":https://github.com/Alexpux/mingw-builds/blob/master/patches/tcl/tcl-8.6.1-mingwexcept.patch
+
+If you rebuild the Tcl system don't forget to type before configuration:
+
+bc. make clean
+make distclean
 
 3) Then go on to build your extension with defining the prefixes, the source, the include and the lib path, e.g.:
 
-bc. export CC=$PREFIX-gcc
+bc.. # 32bit
+GCCPATH=~/mingw64/mingw-w64-i686/bin/
+PREFIX=$GCCPATH/i686-w64-mingw32
+
+# 64bit
+# GCCPATH=~/mingw-w64-x86_64/bin
+# PREFIX=$GCCPATH/x86_64-w64-mingw32
+
+export CC=$PREFIX-gcc
 export CXX=$PREFIX-g++
 export CPP=$PREFIX-cpp
 export RANLIB=$PREFIX-ranlib
 export LD=$PREFIX-ld
 ...
 
-Then finally start the build process:
+p. Then we finally start the build process:
 
 bc. $CC -Wall -shared -DUSE_TCL_STUBS \
 -I $TCL_INCLUDE -o my_extension.dll $SRCPATH/my_extension.c \
