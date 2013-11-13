@@ -39,3 +39,9 @@ p. Then we finally start the build process:
 bc. $CC -Wall -shared -DUSE_TCL_STUBS \
 -I $TCL_INCLUDE -o my_extension.dll $SRCPATH/my_extension.c \
 -L $TCL_WIN_BUILD -ltclstub85
+
+Note: To successfully build the _stretchkey_ extension we have to add the definition -DRUNTIME_ENDIAN otherwise Tcllib's SHA256 module will offer wrong results. In the following 32bit example _libtclstub85.a_ has been copied into the mingw64 32bit library: 
+
+bc. $CC -Wall -shared -DRUNTIME_ENDIAN -DUSE_TCL_STUBS \
+-I $TCL_INCLUDE -o stretchkey.dll $SRCPATH/stretch.c $SRCPATH/sha256.c \
+-L ~/mingw64/mingw-w64-x86_64/lib32 -ltclstub85
