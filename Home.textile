@@ -9,7 +9,7 @@ Thanks go to @maxgladwell for this tip on how to launch under the new MacOS.
 
 h2. 2013-11-9
 
-There is a new OSX package available at "zdia.de/downloads/gorilla/gorilla15372.zip":zdia.de/downloads/gorilla/gorilla15372.zip
+There is a new OSX package available at "zdia.de/downloads/gorilla/gorilla15372.zip":http://zdia.de/downloads/gorilla/gorilla15372.zip
 
 Feedbacks of Maverick users are highly appreciated.
 
