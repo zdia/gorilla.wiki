@@ -6,7 +6,7 @@ You can find Gatekeeper settings in System Preferences > Security & Privacy > Ge
 
 To disable Gatekeeper, click on the lock on the lower left of the window and type in your system password.
 
-By default Gatekeeper will only open apps purchased and downloaded from the Mac App Store or from a list of ???identified developers??? that have been given the ok from Apple by obtaining a unique Developer ID.  To install other apps, select the option to install from Anywhere.
+By default Gatekeeper will only open apps purchased and downloaded from the Mac App Store or from a list of "identified developers" that have been given the ok from Apple by obtaining a unique Developer ID.  To install other apps, select the option to install from Anywhere.
 
 You can turn Gatekeeper back on after you have installed Password Gorilla.
 (Thanks to github user etillier for the explanation on how to turn Gatekeeper off.)
