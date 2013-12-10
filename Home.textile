@@ -2,6 +2,15 @@ h2. 2013-12-10 - MacOS Gatekeeper news:
 
 It seems that MacOS now has a feature called "Gatekeeper" which prevents third party applications from running on MacOS.  If you are having trouble getting Password Gorilla to run on a newer MacOS, try turning off Gatekeeper.
 
+You can find Gatekeeper settings in System Preferences > Security & Privacy > General.
+
+To disable Gatekeeper, click on the lock on the lower left of the window and type in your system password.
+
+By default Gatekeeper will only open apps purchased and downloaded from the Mac App Store or from a list of ???identified developers??? that have been given the ok from Apple by obtaining a unique Developer ID.  To install other apps, select the option to install from Anywhere.
+
+You can turn Gatekeeper back on after you have installed Password Gorilla.
+(Thanks to etiller for the explanation on how to turn Gatekeeper off.)
+
 h2. 2013-10-23 - MacOS Maverick news:
 
 It seems that to launch the Mac Gorilla bundle under the new MacOS Maverick that one first needs to perform the following steps:
