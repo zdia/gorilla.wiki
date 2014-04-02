@@ -15,7 +15,7 @@ stretch.c sha256.c \
 
 *How to create the twofish extension:*
 
-bc. gcc -dynamiclib -fno-common -O3 -fomit-frame-pointer -DUSE_TCL_STUBS -fPIC -DRUNTIME_ENDIAN -Wall \
+bc. gcc -dynamiclib -fno-common -O3 -fomit-frame-pointer -DUSE_TCL_STUBS -fPIC -Wall \
 -I /Library/Frameworks/Tcl.framework/Headers/ \
 -I /Library/Frameworks/Tcl.framework/PrivateHeaders/ \
 twofish2tcl.c \
