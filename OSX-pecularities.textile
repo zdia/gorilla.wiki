@@ -3,9 +3,9 @@ h3. 1. Compiling a C extension for OSX
 *How to create the stretchkey extension:*
 
 Testing environment:
-OSX Tcl version 8.5.7
-gcc version 4.2.1 (Apple Inc. build 5646)
-PWGorilla 8.5.7
+* OSX Tcl version 8.5.7
+* gcc version 4.2.1 (Apple Inc. build 5646)
+* PWGorilla 8.5.7
 
 bc. gcc -dynamiclib -fno-common -O3 -fomit-frame-pointer -DUSE_TCL_STUBS -fPIC -DRUNTIME_ENDIAN -Wall \
 -I /Library/Frameworks/Tcl.framework/Headers/ \
