@@ -96,10 +96,15 @@ h2. Versions
 
 *1.6 in work*
 
+Planned refacturing on the basis of Tcl/Tk 8.6
+
+*1.5.3.8 (released ... 2014)*
+
+* Fixing issues (OSX)
+* Enable copy-paste actions in the view login dialogs
 * Notification when the database file has been updated while the program is open (issue #119)
-* C extension stretchkey.so enabling ca. 1 million iterations in 1 sec (commit 8868060)
-* Code reorganization
-* New Twofish extension based on optimized C code (Drew Csillag)
+* New stretchkey C extension enabling ca. 1 million iterations in 1 sec
+* New Twofish C extension based on optimized C code (Drew Csillag)
 * Addition of password change logging feature.
 
 *1.5.3.7 (released Wed Mar 13 2013)*
