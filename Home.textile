@@ -98,7 +98,7 @@ h2. Versions
 
 Planned refacturing on the basis of Tcl/Tk 8.6
 
-*1.5.3.8 (released ... 2014)*
+*1.5.3.8 (Testing phase)*
 
 * Fixing issues (OSX)
 * Enable copy-paste actions in the view login dialogs
