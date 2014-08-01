@@ -79,6 +79,8 @@ p. I'm nearly certain it is not a bug.  There are a mountain of complaints about
 
 p. The inter-operation is supposed to work via paste from clipboard.  And paste from clipboard requires the receiving program be coded to accept the paste (the actual workings are that the "paste" program has to ask for the clipboard contents).  Some author of pinentry-gtk-2 decided to omit the code to ask for the clipboard contents, and so pinentry-gtk-2 is unable to accept a paste of anything from anywhere.  The true fix here is to either complain to pinentry some more until they fix it, or submit a patch adding the necessary code to ask for the clipboard contents.  And the patch has two sub-problems.  One, I can not create such a patch, and two, if the pinentry maintainers operate under the incorrect belief that no-paste is a security enhancement then they likely would refuse a patch adding paste capability. (rle 2011-07-31)
 
+p. Update: I see now that KeePassX has a feature they call "AutoType".  This is specifically mentioned in reference to working around pinentry's blockade on the X-clipboard input.  Do you think you could implement something like this for gorilla? (pmouse 2012-07-31)
+
 <hr>
 
 6) Support for the "kill" text command and, perhaps, the "backspace word" command.  "CTRL-U" "kills" a whole line text in most Linux applications and it would be especially handy in gorilla.  Sometimes one makes a mistake near the end of a long passphrase and "kill" is exactly what you want to start over.  Also, it would be nice to be able to backspace over whole words elsewhere in gorilla, if only for consistency of experience.  CTRL-BACKSPACE is good, but I like the traditional CTRL-W, too.
