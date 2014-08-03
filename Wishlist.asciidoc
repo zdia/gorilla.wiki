@@ -81,6 +81,16 @@ p. The inter-operation is supposed to work via paste from clipboard.  And paste 
 
 p. Update: I see now that KeePassX has a feature they call "AutoType".  This is specifically mentioned in reference to working around pinentry's blockade on the X-clipboard input.  Do you think you could implement something like this for gorilla? (pmouse 2012-07-31)
 
+p. KeePassX's "AutoType" is a keystroke injection system.  It works by injecting fake keypresses into the input stream such that applications believe the user was typing when in fact it was KeePassX doing the typing.  Implementing something like this for Gorilla is more difficult for several reasons:
+
+1) Tk (Tcl's windowing library, which Gorilla utilizes) has no support for injection of fake keystrokes into the system.  So any ability to add this would depend upon a binary extension for Tcl/Tk that provided the ability.
+
+2) The three major windowing systems upon which Gorilla runs all have different ways of injecting keystrokes, which means a binary extension really translates into three different binary extensions, one each for X11, MacOS, and Windows.
+
+The Tcl wiki lists the TWAPI (http://wiki.tcl.tk/9886) extension as possibly providing the function under MSWindows.  Under X11 the xdotool (http://www.semicomplete.com/projects/xdotool/) command (if installed) might also serve the same purpose.  I have zero idea what might be available for MacOS to achieve this functionality.
+
+In other words, it is not a trivial change...  
+
 <hr>
 
 6) Support for the "kill" text command and, perhaps, the "backspace word" command.  "CTRL-U" "kills" a whole line text in most Linux applications and it would be especially handy in gorilla.  Sometimes one makes a mistake near the end of a long passphrase and "kill" is exactly what you want to start over.  Also, it would be nice to be able to backspace over whole words elsewhere in gorilla, if only for consistency of experience.  CTRL-BACKSPACE is good, but I like the traditional CTRL-W, too.
