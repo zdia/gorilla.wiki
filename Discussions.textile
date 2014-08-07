@@ -1,3 +1,7 @@
+h2. Newbie Questions
+
+# Are There any plans to add the Password Safe 'Additional' tab in the edit dialog? I use PS a lot to bring up putty windows with various hosts and user names. The 'Additional' tab allows one to specify a program to run and a way to reference fields defined in its 'Basic' tab. It appears with Gorilla this is currently not possible.
+
 h2. Why Tcl?
 
 (in work ...)
