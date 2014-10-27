@@ -1,0 +1,3 @@
+Github user @etillier provided the following information on how to bypass Gatekeeper without fully disabling it:
+
+If you don't want to enable "allow apps downloaded from anywhere" in system preferences, you can just press the control key and click on the app. Chose Open in the menu. This creates an exception in your security setting just for that app, and from then on you can just click on it to open it.
