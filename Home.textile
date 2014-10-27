@@ -1,4 +1,4 @@
-"MacOS Gatekeeper Information(MacOS Gatekeeper Information):https://github.com/zdia/gorilla/wiki/MacOS-Gatekeeper
+"MacOS Gatekeeper Information(MacOS Gatekeeper Information)":https://github.com/zdia/gorilla/wiki/MacOS-Gatekeeper
 
 
 h2. 2013-12-10 - MacOS Gatekeeper news:
