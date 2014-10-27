@@ -1,3 +1,6 @@
+"MacOS Gatekeeper Information(MacOS Gatekeeper Information):https://github.com/zdia/gorilla/wiki/MacOS-Gatekeeper
+
+
 h2. 2013-12-10 - MacOS Gatekeeper news:
 
 It seems that MacOS now has a feature called "Gatekeeper" which prevents third party applications from running on MacOS.  If you are having trouble getting Password Gorilla to run on a newer MacOS, try turning off Gatekeeper.
