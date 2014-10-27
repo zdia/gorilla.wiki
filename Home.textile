@@ -1,4 +1,4 @@
-"MacOS Gatekeeper Information(MacOS Gatekeeper Information)":https://github.com/zdia/gorilla/wiki/MacOS-Gatekeeper
+If you are a MacOS user, and you receive an error message that "Gorilla is damaged", please see the "MacOS Gatekeeper Information(MacOS Gatekeeper Information)":https://github.com/zdia/gorilla/wiki/MacOS-Gatekeeper page for details of how to allow Password Gorilla to run on your Mac.
 
 
 h2. 2013-12-10 - MacOS Gatekeeper news:
