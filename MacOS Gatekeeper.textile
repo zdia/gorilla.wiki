@@ -1,4 +1,4 @@
-h2. 2014-10-23 More Gatekeeper info:
+h2. 2014-10-22 More Gatekeeper info:
 
 Github user @etillier provided the following information on how to bypass Gatekeeper without fully disabling it:
 
