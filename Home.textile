@@ -1,6 +1,6 @@
 h2. 2014-10-27
 
-New MacOS bundle available at http://gorilla.dp100.com/downloads/ to fix Issue #122.
+New MacOS bundle available at "":http://gorilla.dp100.com/downloads/ to fix Issue #122.
 
 Direct download link: http://gorilla.dp100.com/downloads/gorilla.mac.15373.zip
 GPG signature: http://gorilla.dp100.com/downloads/gorilla.mac.15373.zip.sig
