@@ -2,8 +2,8 @@ h2. 2014-10-27
 
 New MacOS bundle available at "http://gorilla.dp100.com/downloads/(PWGorilla download site)":http://gorilla.dp100.com/downloads/ to fix Issue #122.
 
-Direct download link: http://gorilla.dp100.com/downloads/gorilla.mac.15373.zip
-GPG signature: http://gorilla.dp100.com/downloads/gorilla.mac.15373.zip.sig
+Direct download link: "http://gorilla.dp100.com/downloads/gorilla.mac.15373.zip(PWGorilla direct download link)"http://gorilla.dp100.com/downloads/gorilla.mac.15373.zip
+GPG signature: "http://gorilla.dp100.com/downloads/gorilla.mac.15373.zip.sig(GPG signature direct download link)":http://gorilla.dp100.com/downloads/gorilla.mac.15373.zip.sig
 
 If you are a MacOS user, and you receive an error message that "Gorilla is damaged", please see the "MacOS Gatekeeper Information(MacOS Gatekeeper Information)":https://github.com/zdia/gorilla/wiki/MacOS-Gatekeeper page for details of how to allow Password Gorilla to run on your Mac.
 
