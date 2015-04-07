@@ -139,3 +139,10 @@ This is Linux/Unix specific however, because it is actually executing the extern
 (hughh, 29 Jan 2014)
 ***
 I would very much like to see a "read-only" option.  I keep my password safes in Dropbox so I can access them from multiple computers, and I'd like to be able to avoid inadvertently making changes from multiple systems by having them each -- except for the main system I use -- start up in read-only mode.  That way I'd have to explicitly change the mode to read-write on other systems before I could change any data.
+
+***
+(PorcelainMouse, 06 April 2015)
+
+YubiKey Support.  This is mentioned on the Discussions wiki page, but I'll put wishlist, too.  I've transitioned to another manager for this feature, but would have liked to have stayed with gorilla.
+
+Maybe this wish should be expanded to two/second-factor support, in general.  But, I think YubiKey is probably best option for first implementation, anyway.
