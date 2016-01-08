@@ -4,6 +4,8 @@ h2. Newbie Questions
 
 # Are there any plans to support Yubico Yubikeys?  Like this: https://www.yubico.com/press/press-releases/leading-open-source-password-manager-password-safe-implements-yubikey-support-2/ ?
 
+# On the GUI characters are to small. How can one set up bigger characters on a GNU/Linux operating system?
+
 h2. Why Tcl?
 
 (in work ...)
