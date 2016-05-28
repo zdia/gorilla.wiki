@@ -1,3 +1,17 @@
+h2. 2016-05-28 - Gatekeeper round 2:
+
+Github user @dspruell reported issue #154 that the below control+click method of bypassing Gatekeeper no longer seems to work with OS X 10.10.5 Yosimite.  After some Google searching it was discovered that deleting a filesystem extended attribute from the "Password Gorilla.app" directory will disable Gatekeeper and allow Password Gorilla to start.  Github user @bellbrad13 confirmed that this fix worked on a fresh download.
+
+The steps are:
+1. Download the Mac Password Gorilla distribution zip file
+2. Extract the "Password Gorilla.app" bundle from the downloaded zip file.
+3. Open Terminal, and if not in the directory containing the extracted "Password Gorilla.app" bundle, perform a "cd ..." to the location of the app. bundle.  The ellipsis "..." above would be replaced by the path on your system to where the app. bundle resides.
+4. Then run this command on the app. bundle directory:
+
+xattr -d com.apple.quarantine Password\ Gorilla.app/
+
+Once this command is run on the app. bundle directory Password Gorilla should launch with no complaints from Gatekeeper.
+
 h2. 2014-10-22 - More Gatekeeper info:
 
 Github user @etillier provided the following information on how to bypass Gatekeeper without fully disabling it:
