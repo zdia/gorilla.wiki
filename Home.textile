@@ -106,7 +106,27 @@ h2. Versions
 
 *1.6 in work*
 
-Planned refacturing on the basis of Tcl/Tk 8.6
+Planned refactoring on the basis of Tcl/Tk 8.6
+
+*pre160 tip as of 2017-11-22*
+
+* Removed old hard coded requirement for a Tcl 8.5 interpreter - now checks for "at least" 8.5 instead of "exactly" 8.5.
+
+* Implement the optional password history feature of the V3 PasswordSafe file format. 
+
+* Find dialog focuses keyboard history to the text entry upon opening.
+
+* Allow Escape key as an additional way to close find dialog window.
+
+* Drop Tcllib UUID generation code, generate type 5 UUID internally now.
+
+* Add some code to attempt to detect usage of a PasswordSafe file via a shared network (i.e., NFS, Dropbox, etc.) and warn user that the file changed since it was loaded to try to prevent data loss from use of a shared file.  Note that this is not full shared usage, the PasswordSafe file format is not designed for shared usage and using PasswordGorilla with a shared file is officially unsupported.  This change simply tries to dull the sharpest knives that might appear from that usage scenario.
+
+* Fix the conflict merge window to allow vertical scrolling when there is insufficient screen height for all of the fields.
+
+* Add copy to clipboard option to the "view entry" window (double click on the URL, username, password or notes fields to copy that item to the clipboard).
+
+
 
 *1.5.3.8 (Testing phase)*
 
