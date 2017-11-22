@@ -1,3 +1,5 @@
+
+
 h2. 2014-10-27
 
 New MacOS bundle available at "http://gorilla.dp100.com/downloads/(PWGorilla download site)":http://gorilla.dp100.com/downloads/ to fix Issue #122.
@@ -88,6 +90,8 @@ h2. Dependencies
 
 If you want to use the source file with the Tcl/Tk you should have installed *Tk 8.5*.
 The standalone versions in the Download directory don't need any installation. They can be run out of the box.
+
+h2. News
 
 h2. Versions
 
