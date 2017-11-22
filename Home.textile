@@ -1,30 +1,5 @@
 "Jump to the News section of this page":https://github.com/zdia/gorilla/wiki#news
 
-h2. 2014-10-27
-
-New MacOS bundle available at "http://gorilla.dp100.com/downloads/(PWGorilla download site)":http://gorilla.dp100.com/downloads/ to fix Issue #122.
-
-Direct download link: "http://gorilla.dp100.com/downloads/gorilla.mac.15373.zip(PWGorilla direct download link)":http://gorilla.dp100.com/downloads/gorilla.mac.15373.zip
-GPG signature: "http://gorilla.dp100.com/downloads/gorilla.mac.15373.zip.sig(GPG signature direct download link)":http://gorilla.dp100.com/downloads/gorilla.mac.15373.zip.sig
-
-If you are a MacOS user, and you receive an error message that "Gorilla is damaged", please see the "MacOS Gatekeeper Information(MacOS Gatekeeper Information)":https://github.com/zdia/gorilla/wiki/MacOS-Gatekeeper page for details of how to allow Password Gorilla to run on your Mac.
-
-
-h2. 2013-10-23 - MacOS Maverick news:
-
-It seems that to launch the Mac Gorilla bundle under the new MacOS Maverick that one first needs to perform the following steps:
-
-1) Right click on the Password Gorilla.app and click "Get Info"
-2) Turn on the checkmark to "Open in 32-bit mode"
-
-Thanks go to @maxgladwell for this tip on how to launch under the new MacOS.
-
-h2. 2013-11-9
-
-There is a new OSX package available at "zdia.de/downloads/gorilla/gorilla15372.zip":http://zdia.de/downloads/gorilla/gorilla15372.zip
-
-Feedbacks of Maverick users are highly appreciated.
-
 h2. Description
 
 *Password Gorilla - a cross-platform password manager*
@@ -92,6 +67,32 @@ If you want to use the source file with the Tcl/Tk you should have installed *Tk
 The standalone versions in the Download directory don't need any installation. They can be run out of the box.
 
 h2. News
+
+h2. 2014-10-27
+
+New MacOS bundle available at "http://gorilla.dp100.com/downloads/(PWGorilla download site)":http://gorilla.dp100.com/downloads/ to fix Issue #122.
+
+Direct download link: "http://gorilla.dp100.com/downloads/gorilla.mac.15373.zip(PWGorilla direct download link)":http://gorilla.dp100.com/downloads/gorilla.mac.15373.zip
+GPG signature: "http://gorilla.dp100.com/downloads/gorilla.mac.15373.zip.sig(GPG signature direct download link)":http://gorilla.dp100.com/downloads/gorilla.mac.15373.zip.sig
+
+If you are a MacOS user, and you receive an error message that "Gorilla is damaged", please see the "MacOS Gatekeeper Information(MacOS Gatekeeper Information)":https://github.com/zdia/gorilla/wiki/MacOS-Gatekeeper page for details of how to allow Password Gorilla to run on your Mac.
+
+
+h2. 2013-10-23 - MacOS Maverick news:
+
+It seems that to launch the Mac Gorilla bundle under the new MacOS Maverick that one first needs to perform the following steps:
+
+1) Right click on the Password Gorilla.app and click "Get Info"
+2) Turn on the checkmark to "Open in 32-bit mode"
+
+Thanks go to @maxgladwell for this tip on how to launch under the new MacOS.
+
+h2. 2013-11-9
+
+There is a new OSX package available at "zdia.de/downloads/gorilla/gorilla15372.zip":http://zdia.de/downloads/gorilla/gorilla15372.zip
+
+Feedbacks of Maverick users are highly appreciated.
+
 
 h2. Versions
 
