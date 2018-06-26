@@ -108,7 +108,7 @@ h2. Versions
 
 Planned refactoring on the basis of Tcl/Tk 8.6
 
-*pre160 tip as of 2017-11-22*
+*pre160 tip as of 2018-06-26*
 
 * Removed old hard coded requirement for a Tcl 8.5 interpreter - now checks for "at least" 8.5 instead of "exactly" 8.5.
 
@@ -126,7 +126,7 @@ Planned refactoring on the basis of Tcl/Tk 8.6
 
 * Add copy to clipboard option to the "view entry" window (double click on the URL, username, password or notes fields to copy that item to the clipboard).
 
-
+* Change title bar text to indicate presence of unsaved changes to currently open password safe file.
 
 *1.5.3.8 (Testing phase)*
 
