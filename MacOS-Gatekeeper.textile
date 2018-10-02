@@ -6,7 +6,7 @@ The steps are:
 1. Download the Mac Password Gorilla distribution zip file
 2. Extract the "Password Gorilla.app" bundle from the downloaded zip file.
 3. Open Terminal, and if not in the directory containing the extracted "Password Gorilla.app" bundle, perform a "cd ..." to the location of the app. bundle.  The ellipsis "..." above would be replaced by the path on your system to where the app. bundle resides.
-4. Then run this command on the app. bundle directory:
+4. Then execute this command on the app. bundle directory:
 
 xattr -d com.apple.quarantine Password\ Gorilla.app/
 
