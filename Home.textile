@@ -128,6 +128,8 @@ Planned refactoring on the basis of Tcl/Tk 8.6
 
 * Change title bar text to indicate presence of unsaved changes to currently open password safe file.
 
+* Fix for non-ASCII character corruption (Github issue #196).
+
 *1.5.3.8 (Testing phase)*
 
 * Fixing issues (OSX)
