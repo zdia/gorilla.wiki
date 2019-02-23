@@ -1,4 +1,4 @@
-"Jump to the News section of this page":https://github.com/zdia/gorilla/wiki#news
+"Jump to the News section of this page":https://github.com/zdia/gorilla/wiki#news (last update 2019-02-23)
 
 h2. Description
 
@@ -66,6 +66,12 @@ If you want to use the source file with the Tcl/Tk you should have installed *Tk
 The standalone versions in the Download directory don't need any installation. They can be run out of the box.
 
 h2. News
+
+h2. 2019-02-23
+
+h3. New 1.6.0-beta-1 .kit file released.
+
+The current tip of the pre160 branch (commit 5b3be9ba867fb4c74a3a40472931f6b4d849586b) has been packaged into an OS independent .kit file and placed on the "downloads page":https://gorilla.dp100.com/downloads/ .  As a .kit file is OS independent, to try out the new beta1 release, an OS dependent TclKit executable is needed.  Several different TclKit executables can be found in the "Tclkit support files":https://gorilla.dp100.com/downloads/tclkit/ area of the download page.  Note that 1.6.0-beta-1 was packaged this way to simplify releasing the commit as a beta testing package.  Please give it a try and provide feedback as to any issues that are found.  And, as is always a good idea, please do backup your password safe database file before performing any testing.  Better safe than sorry with your saved passwords data.
 
 h2. 2017-11-22
 
