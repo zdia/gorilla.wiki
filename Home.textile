@@ -16,7 +16,6 @@ A help file (English, Italian, Portuguese) is integrated.
 
 *Standalone versions:* Executable Starkits for those who do not want to install a full Tcl/Tk environment on their computers are available at:
 
-"http://www.zdia.de/downloads/gorilla/":http://www.zdia.de/downloads/gorilla/
 "http://gorilla.dp100.com/downloads/":http://gorilla.dp100.com/downloads/
 
 <font color = red>*Note*: Github has canceled its download service since 2013. <font color = black>
