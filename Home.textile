@@ -36,24 +36,24 @@ MacOSX users can also use the _Macupdate_ service:
 
 bc. tclkit-<platform> gorilla-<version>.kit
 
-For *Debian packages* (version 1.5.3.4) see here: "http://packages.debian.org/sid/password-gorilla":http://packages.debian.org/sid/password-gorilla
+For *Debian packages* (version 1.6.0~git20180203.228bbbb-1) see here: "http://packages.debian.org/sid/password-gorilla":http://packages.debian.org/sid/password-gorilla
 
 For a *FreeBSD* port (version 1.5.3.6) look at the "FreeBSD's ports site":http://cvsweb.freebsd.org/ports/security/gorilla
 
-For a *Ubuntu* package (version 1.5.3.4-1) see here: "http://packages.ubuntu.com/oneiric/password-gorilla":http://packages.ubuntu.com/oneiric/password-gorilla
+For a *Ubuntu* package (version 1.6.0~git20180203.228bbbb) see here: "http://packages.ubuntu.com/oneiric/password-gorilla":http://packages.ubuntu.com/oneiric/password-gorilla
 
 To get access to a pwsafe database on your *smartphone* you can try the following products:
-* Jorge Vasquez has just release version 1.2.0 of _pwSafe_, an open source Password Safe port for *iPhone, iPad and iPod Touch*. It costs $1,99 with iTunes file sharing, email attachment loading and manual Dropbox copying. For bidirectional automatic Dropbox sync there's a $1.99 in app purchase option. App Store link: "http://itunes.apple.com/us/app/pwsafe-password-safe-for-ios/id440783112?mt=8&ls=1":http://itunes.apple.com/us/app/pwsafe-password-safe-for-ios/id440783112?mt=8&ls=1. Official website: http://app77.com/pwSafe/
+* Jorge Vasquez has just release version 1.2.0 of _pwSafe_, an open source Password Safe port for *iPhone, iPad and iPod Touch*. It costs $1,99 with iTunes file sharing, email attachment loading and manual Dropbox copying. For bidirectional automatic Dropbox sync there's a $1.99 in app purchase option. App Store link: "http://itunes.apple.com/us/app/pwsafe-password-safe-for-ios/id440783112?mt=8&ls=1":http://itunes.apple.com/us/app/pwsafe-password-safe-for-ios/id440783112?mt=8&ls=1. Official website: "https://pwsafe.info/":https://pwsafe.info/
 
 * _Dropsafe_ is another PasswordSafe-compatible product made for the iOS platform (*iPhone, iPad, iPod*) and used in conjunction with Dropbox, written by Smith Surasmith and available in iTunes at "http://itunes.apple.com/us/app/dropsafe/id440414160?mt=8&ls=1":http://itunes.apple.com/us/app/dropsafe/id440414160?mt=8&ls=1. 
 
-* Jeff Harris has written an *Android* port of _PasswordSafe_ that has received good reviews. The app can be downloaded from "https://market.android.com/details?id=com.jefftharris.passwdsafe":https://market.android.com/details?id=com.jefftharris.passwdsafe. The Sourceforge project is "https://sourceforge.net/apps/mediawiki/passwdsafe/index.php?title=Main_Page":https://sourceforge.net/apps/mediawiki/passwdsafe/index.php?title=Main_Page.
+* Jeff Harris has written an *Android* port of _PasswordSafe_ that has received good reviews. The app can be downloaded from "https://market.android.com/details?id=com.jefftharris.passwdsafe":https://market.android.com/details?id=com.jefftharris.passwdsafe. The Sourceforge project is "https://sourceforge.net/p/passwdsafe/wiki/Home/":https://sourceforge.net/p/passwdsafe/wiki/Home/.
 
 These references are cited from "http://pwsafe.org/relatedprojects.shtml":http://pwsafe.org/relatedprojects.shtml. If you have made experiences with any of this programs give us a feedback, please.
 
 Interested in *Tcl/Tk*? Look at this "site":http://www.tcl.tk/software/tcltk/
 
-For bugs and issues, please login to "github":https://github.com/zdia/gorilla/issues. Macintosh users can also leave a message "here":http://www.scherello.de/gorilla/
+For bugs and issues, please login to "github":https://github.com/zdia/gorilla/issues.
 
 h2. Reviews
 
