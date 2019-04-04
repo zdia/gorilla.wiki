@@ -67,3 +67,9 @@ For the moment, we could create a "Forum" page in the wiki, but that is not a lo
 
 Ah, there is a "Discussions" page in the wiki here on github already.  So for now, ask your questions on that page.
 
+h3. What is the format for CSV imports?
+
+*[Not the creator here]* The first row of the CSV should be the comma separated column names, with the following being supported: <tt>create-time group last-access last-modified last-pass-change lifetime notes password title url user uuid create-time group last-access last-modified last-pass-change lifetime notes password title url user uuid</tt>.
+
+If group or title is missing then one is generated. uuid may be either empty or an 8-4-4-4-12 format UUID. All non-empty times must be of the format "%Y-%m-%d %k-%M-%S %z" ("format docs":https://tcl.tk/man/tcl8.4/TclCmd/clock.htm).
+
