@@ -1,4 +1,4 @@
-"Jump to the News section of this page":https://github.com/zdia/gorilla/wiki#news (last update 2019-02-23)
+"Jump to the News section of this page":https://github.com/zdia/gorilla/wiki#news (last update 2019-05-19)
 
 h2. Description
 
